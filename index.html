@@ -13,7 +13,7 @@
   color-scheme: light dark;
   --bg:#FFFFFF; --card:#FFFFFF; --soft:#F4F4F4; --soft2:#FAFAFA;
   --line:#F0F0F0; --line2:#EBEBEB;
-  --text:#222222; --text2:#333333; --muted:#767676; --faint:#999999;
+  --text:#222222; --text2:#333333; --muted:#5A5A5A; --faint:#666666;
   --accent:#EF6253; --accent-press:#D95346; --accent-soft:#FFF0EE;
   --green:#41B979; --green-text:#248A5C; --green-soft:#EEF9F3;
   --amber-text:#A86400; --amber-soft:#FFF6E8;
@@ -28,7 +28,7 @@
   :root{
     --bg:#111111; --card:#1A1A1A; --soft:#1E1E1E; --soft2:#161616;
     --line:#242424; --line2:#2C2C2C;
-    --text:#F2F2F2; --text2:#DDDDDD; --muted:#A3A3A3; --faint:#7C7C7C;
+    --text:#F2F2F2; --text2:#DDDDDD; --muted:#C2C2C2; --faint:#AFAFAF;
     --accent:#FF6B5C; --accent-press:#E85A4C; --accent-soft:#3A201D;
     --green:#4CC98A; --green-text:#6FD8A4; --green-soft:#163123;
     --amber-text:#F0B35A; --amber-soft:#33270F;
@@ -60,18 +60,17 @@ a{color:inherit;text-decoration:none}
 .faint{color:var(--faint)}
 .unit{font-size:.72em;font-weight:600;color:var(--muted);margin-left:1px}
 
-/* ---------- header (KREAM-like) ---------- */
+/* ---------- header (KREAM-like, Korean-first) ---------- */
 .hdr{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
-.hdr-in{max-width:var(--maxw);margin:0 auto;height:52px;padding:0 12px 0 16px;display:flex;align-items:center;gap:4px}
-.brand{border:0;background:transparent;padding:0 4px 0 0;min-height:44px;display:inline-flex;align-items:baseline;gap:5px;white-space:nowrap}
-.brand .wm{font-size:19px;font-weight:900;letter-spacing:-.04em;line-height:1;color:var(--text)}
-.brand .x{font-size:11px;font-weight:600;color:var(--faint)}
-.brand .gy{font-size:12px;font-weight:800;letter-spacing:-.02em;color:var(--accent)}
-.branch-btn{display:inline-flex;align-items:center;gap:1px;min-height:44px;padding:0 6px;border:0;background:transparent;font-size:13px;font-weight:700;color:var(--text);white-space:nowrap}
-.branch-btn .glyph{width:16px;height:16px;color:var(--faint)}
-.branch-btn::before{content:'';width:1px;height:14px;background:var(--line2);margin-right:8px}
+.hdr-in{max-width:var(--maxw);margin:0 auto;height:54px;padding:0 12px 0 16px;display:flex;align-items:center;gap:2px}
+.brand{border:0;background:transparent;padding:0 2px 0 0;min-height:44px;display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:0;white-space:nowrap}
+.brand .b-sub{font-size:9.5px;font-weight:800;color:var(--accent);line-height:1.15;letter-spacing:-.01em}
+.brand .b-main{font-size:18px;font-weight:900;letter-spacing:-.045em;line-height:1.12;color:var(--text)}
+.branch-btn{display:inline-flex;align-items:center;gap:1px;min-height:44px;padding:0 6px;border:0;background:transparent;font-size:15px;font-weight:800;letter-spacing:-.02em;color:var(--text);white-space:nowrap}
+.branch-btn .glyph{width:16px;height:16px;color:var(--muted)}
+.branch-btn::before{content:'';width:1px;height:16px;background:var(--line2);margin-right:7px}
 .hdr-sp{flex:1}
-.staff-chip{min-height:44px;padding:0 12px;border:1px solid var(--line2);border-radius:999px;background:var(--bg);font-size:11.5px;font-weight:700;color:var(--muted);white-space:nowrap;display:inline-flex;align-items:center}
+.staff-chip{min-height:44px;padding:0 11px;border:1px solid var(--line2);border-radius:999px;background:var(--bg);font-size:11px;font-weight:700;color:var(--muted);white-space:nowrap;display:inline-flex;align-items:center}
 .staff-chip:active{background:var(--soft)}
 .cattabs{max-width:var(--maxw);margin:0 auto;display:flex;gap:18px;padding:0 16px;overflow-x:auto;scrollbar-width:none}
 .cattabs::-webkit-scrollbar{display:none}
@@ -85,12 +84,12 @@ a{color:inherit;text-decoration:none}
 .hero-wrap{display:flex;flex-direction:column;gap:12px;padding-top:14px}
 .hero{position:relative;border-radius:8px;overflow:hidden;background:linear-gradient(118deg,#1C1C1E 0%,#2A2A2E 58%,#3D3D42 100%);color:#FFFFFF;padding:16px 18px 14px;min-height:170px;display:flex;flex-direction:column;justify-content:flex-end;gap:4px}
 .hero-txt{position:relative;z-index:2;max-width:calc(100% - 96px);display:flex;flex-direction:column;align-items:flex-start;gap:4px}
-.hero-eyebrow{font-size:10.5px;font-weight:700;letter-spacing:.02em;color:rgba(255,255,255,.62)}
+.hero-eyebrow{font-size:10.5px;font-weight:700;letter-spacing:.02em;color:rgba(255,255,255,.68)}
 .hero h1{font-size:20px;font-weight:800;line-height:1.24;letter-spacing:-.03em;color:#FFFFFF}
-.hero p{font-size:11px;line-height:1.45;color:rgba(255,255,255,.72)}
+.hero p{font-size:11px;line-height:1.45;color:rgba(255,255,255,.78)}
 .hero-btn{margin-top:4px;min-height:44px;padding:0 16px;border:0;border-radius:999px;background:#FFFFFF;color:#191919;font-size:12.5px;font-weight:800;display:inline-flex;align-items:center}
 .hero-chips{display:flex;flex-wrap:wrap;gap:4px 5px;margin-top:2px}
-.hero-chips span{font-size:9.5px;font-weight:500;color:rgba(255,255,255,.74);white-space:nowrap;background:rgba(255,255,255,.10);padding:2px 6px;border-radius:4px;line-height:1.3}
+.hero-chips span{font-size:9.5px;font-weight:500;color:rgba(255,255,255,.8);white-space:nowrap;background:rgba(255,255,255,.12);padding:2px 6px;border-radius:4px;line-height:1.3}
 .hero-img{position:absolute;right:16px;top:50%;transform:translateY(-50%);width:96px;height:96px;border-radius:10px;object-fit:cover;border:1px solid rgba(255,255,255,.16);box-shadow:0 8px 22px rgb(0 0 0 / .35)}
 @media (min-width:700px){
   .hero{min-height:220px;padding:28px 28px 24px}
@@ -99,6 +98,15 @@ a{color:inherit;text-decoration:none}
   .hero p{font-size:14px}
   .hero-img{width:168px;height:168px;right:32px;border-radius:12px}
 }
+
+/* search */
+.searchbar{display:flex;align-items:center;gap:4px;background:var(--soft);border-radius:10px;padding:0 2px 0 12px;min-height:44px;margin-top:12px}
+.searchbar > .glyph{width:18px;height:18px;color:var(--muted);flex:none}
+.searchbar input{flex:1;min-width:0;height:44px;border:0;background:transparent;font-size:13.5px;color:var(--text);outline:none}
+.searchbar input::placeholder{color:var(--faint)}
+.searchbar input::-webkit-search-cancel-button{display:none}
+.s-clear{width:44px;height:44px;border:0;background:transparent;color:var(--muted);display:inline-flex;align-items:center;justify-content:center;border-radius:50%;flex:none}
+.s-clear .glyph{width:18px;height:18px}
 
 /* cross banner */
 .xban{width:100%;display:flex;align-items:center;gap:12px;padding:14px 14px 14px 16px;background:var(--card);border:1px solid var(--line2);border-radius:10px;text-align:left;min-height:76px}
@@ -124,7 +132,7 @@ a{color:inherit;text-decoration:none}
 
 /* ---------- product grid (KREAM card) ---------- */
 .pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px;padding:14px 0 4px}
-.pcard{display:flex;flex-direction:column;min-width:0}
+.pcard{display:flex;flex-direction:column;min-width:0;cursor:pointer}
 .ptile{position:relative;aspect-ratio:1/1;background:var(--soft);border-radius:10px;overflow:hidden}
 .ptile img{width:100%;height:100%;object-fit:cover;display:block}
 .pbadge{position:absolute;top:8px;left:8px;font-size:10px;font-weight:800;line-height:1;padding:5px 6px;border-radius:4px;letter-spacing:-.01em}
@@ -133,14 +141,15 @@ a{color:inherit;text-decoration:none}
 .pbadge.special{background:#222222;color:#FFFFFF}
 @media (prefers-color-scheme: dark){ .pbadge.flyer{background:#F2F2F2;color:#111111} }
 .pctrl{position:absolute;right:8px;bottom:8px;display:flex;align-items:center}
-.padd{width:44px;height:44px;border-radius:50%;border:0;background:#FFFFFF;color:#222222;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgb(0 0 0 / .16)}
-.padd .glyph{width:20px;height:20px}
-.padd:active{transform:scale(.94)}
+.padd{height:44px;min-width:44px;padding:0 12px 0 9px;border-radius:999px;border:0;background:#FFFFFF;color:#222222;display:inline-flex;align-items:center;gap:1px;font-size:12px;font-weight:800;letter-spacing:-.01em;box-shadow:0 2px 10px rgb(0 0 0 / .16);white-space:nowrap}
+.padd .plus{font-size:15px;line-height:1;font-weight:800;margin-right:1px}
+.padd:active{transform:scale(.95)}
 .stepper{display:inline-flex;align-items:center;background:#FFFFFF;color:#222222;border-radius:999px;box-shadow:0 2px 10px rgb(0 0 0 / .16);height:44px}
 .stepper .step{width:44px;height:44px;border:0;background:transparent;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;color:#222222;padding:0}
 .stepper .step .glyph{width:16px;height:16px}
 .stepper .step:active{background:rgba(0,0,0,.07)}
-.stepper .qty{min-width:18px;text-align:center;font-weight:800;font-size:13px;color:#222222}
+.stepper .step:disabled{opacity:.35}
+.stepper .qty{min-width:16px;text-align:center;font-weight:800;font-size:13px;color:#222222}
 .pinfo{display:flex;flex-direction:column;gap:2px;padding:8px 2px 0}
 .pbrand{font-size:11px;font-weight:700;color:var(--text);line-height:1.3}
 .pbrand.gyp{color:var(--accent)}
@@ -150,7 +159,7 @@ a{color:inherit;text-decoration:none}
 .pprice .pct{color:var(--accent);font-weight:800;font-size:14px}
 .pprice strong{font-size:14.5px;font-weight:800;color:var(--text);letter-spacing:-.02em}
 .pprice s{font-size:11px;color:var(--faint);font-weight:400}
-.pmeta{font-size:10px;color:var(--faint);line-height:1.35;margin-top:1px}
+.pmeta{font-size:10.5px;color:var(--faint);line-height:1.35;margin-top:1px}
 .hstrip{display:flex;gap:12px;overflow-x:auto;padding:10px 0 4px;scrollbar-width:none}
 .hstrip::-webkit-scrollbar{display:none}
 .hstrip .pcard{flex:0 0 44%;min-width:148px;max-width:230px}
@@ -171,14 +180,14 @@ a{color:inherit;text-decoration:none}
 .chip{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:44px;padding:0 15px;border:0;border-radius:999px;background:var(--soft);color:var(--text2);font-size:12.5px;font-weight:700;white-space:nowrap}
 .chip[aria-pressed="true"]{background:var(--black);color:var(--on-black)}
 .chip:active{transform:scale(.97)}
-.chip .cnt{font-weight:500;opacity:.7;font-size:11px}
+.chip .cnt{font-weight:600;opacity:.72;font-size:11px}
 .gyp-head{display:flex;align-items:center;gap:14px;padding:18px 0 4px}
 .gyp-head img{width:64px;height:64px;border-radius:10px;object-fit:cover;background:var(--soft);flex:none}
 .gyp-head-txt{display:flex;flex-direction:column;gap:1px;min-width:0}
 .gyp-head .eyebrow{font-size:11px;font-weight:800;color:var(--accent)}
 .gyp-head h2{font-size:21px;font-weight:800;letter-spacing:-.03em;line-height:1.3}
 .gyp-head p{font-size:11.5px;color:var(--faint)}
-.empty-box{display:flex;flex-direction:column;align-items:center;gap:8px;padding:56px 16px;text-align:center}
+.empty-box{display:flex;flex-direction:column;align-items:center;gap:8px;padding:56px 16px;text-align:center;grid-column:1 / -1}
 .empty-box .glyph{width:40px;height:40px;color:var(--faint)}
 .empty-box strong{font-size:15px;font-weight:800}
 .empty-box p{font-size:12.5px;color:var(--muted);line-height:1.5}
@@ -191,6 +200,7 @@ a{color:inherit;text-decoration:none}
 .btn.key{background:var(--black);color:var(--on-black)}
 .btn.accent{background:var(--accent);color:#FFFFFF}
 .btn.line{background:var(--card);border:1px solid var(--line2);color:var(--text)}
+.btn.danger{background:var(--danger-soft);color:var(--danger-text)}
 .btn.block{width:100%}
 .btn.big{min-height:52px;font-size:15px;border-radius:10px}
 .btn.sm{padding:0 12px;font-size:12px}
@@ -205,6 +215,7 @@ a{color:inherit;text-decoration:none}
 .tag.green{background:var(--green-soft);color:var(--green-text)}
 .tag.black{background:var(--black);color:var(--on-black)}
 .tag.amber{background:var(--amber-soft);color:var(--amber-text)}
+.tag.danger{background:var(--danger-soft);color:var(--danger-text)}
 .tag.line{background:var(--card);border:1px solid var(--line2);color:var(--muted)}
 
 /* ---------- cart tab ---------- */
@@ -238,16 +249,20 @@ a{color:inherit;text-decoration:none}
 .notice.amber strong{color:var(--amber-text)}
 .notice.green{background:var(--green-soft);color:var(--green-text)}
 .notice.green strong{color:var(--green-text)}
+.notice + .notice{margin-top:8px}
 .combine{display:flex;gap:9px;align-items:flex-start;background:var(--green-soft);color:var(--green-text);border-radius:10px;padding:12px}
 .combine .glyph{width:18px;height:18px;margin-top:1px}
 .combine strong{display:block;font-size:13px;font-weight:800;color:var(--green-text)}
-.combine span{display:block;font-size:11.5px;line-height:1.45;margin-top:2px;opacity:.92}
+.combine span{display:block;font-size:11.5px;line-height:1.45;margin-top:2px;opacity:.95}
 .cart-sum{display:flex;flex-direction:column;gap:6px;padding:16px 0 6px}
 .cs-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:var(--muted)}
 .cs-row strong{color:var(--text);font-weight:700}
+.cs-row .cs-hint{font-size:10.5px;color:var(--faint);font-weight:400}
 .cs-row.total{border-top:1px solid var(--line);padding-top:10px;margin-top:4px;color:var(--text);font-size:14px}
 .cs-row.total strong{font-size:19px;font-weight:800;letter-spacing:-.02em}
-.cart-cta{margin-top:10px}
+.cart-note{font-size:10.5px;color:var(--faint);line-height:1.5;margin-top:2px}
+.cart-cta{margin-top:10px;display:flex;width:100%;flex:none}
+.cart-weight{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding-top:6px}
 
 /* ---------- order cards ---------- */
 .stack{display:flex;flex-direction:column;gap:12px}
@@ -273,13 +288,15 @@ a{color:inherit;text-decoration:none}
 .ob-lines em{font-style:normal;color:var(--accent);font-size:11px}
 .oc-foot{display:flex;gap:5px;align-items:flex-start;font-size:11.5px;color:var(--muted);line-height:1.45}
 .oc-foot .glyph{width:15px;height:15px;margin-top:2px}
+.oc-fees{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:8px}
+.oc-fees strong{color:var(--text);font-weight:800}
 .tagline{display:flex;flex-wrap:wrap;gap:6px}
 
 /* ---------- float bar + tab bar ---------- */
 .floatbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(64px + var(--safe-b));z-index:35;width:calc(100% - 24px);max-width:480px;height:52px;border:0;border-radius:10px;padding:0;display:flex;align-items:stretch;overflow:hidden;box-shadow:var(--shadow);background:var(--black);color:var(--on-black);font-weight:700}
 .floatbar .fb-left{flex:1;display:flex;align-items:center;justify-content:center;gap:4px;font-size:13px;letter-spacing:-.01em;white-space:nowrap;padding:0 8px}
 .floatbar .fb-left strong{font-weight:800}
-.floatbar .fb-go{flex:none;width:116px;background:var(--accent);color:#FFFFFF;display:inline-flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;letter-spacing:-.01em}
+.floatbar .fb-go{flex:none;width:118px;background:var(--accent);color:#FFFFFF;display:inline-flex;align-items:center;justify-content:center;font-size:13.5px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
 .floatbar:active{opacity:.94}
 .tabbar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--bg);border-top:1px solid var(--line);padding-bottom:var(--safe-b)}
 .tabbar-in{max-width:560px;margin:0 auto;height:56px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
@@ -318,7 +335,7 @@ a{color:inherit;text-decoration:none}
 .sg-total{display:flex;justify-content:space-between;font-size:12.5px;border-top:1px solid var(--line2);padding-top:8px}
 .sg-total strong{font-weight:800}
 .field{display:flex;flex-direction:column;gap:7px}
-.fh{font-size:13px;font-weight:800;letter-spacing:-.01em;display:flex;align-items:baseline;gap:6px}
+.fh{font-size:13px;font-weight:800;letter-spacing:-.01em;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
 .fh small{font-size:10.5px;font-weight:400;color:var(--faint)}
 .input{width:100%;min-height:44px;border:0;border-radius:8px;background:var(--soft);padding:0 12px;font-size:13px;color:var(--text);outline:none}
 .input:focus{box-shadow:inset 0 0 0 1.5px var(--text)}
@@ -359,11 +376,34 @@ a{color:inherit;text-decoration:none}
 .switch[aria-checked="true"]::before{background:var(--accent)}
 .switch[aria-checked="true"] .knob{transform:translateX(24px)}
 
+/* ---------- detail sheet ---------- */
+.d-top{display:flex;flex-direction:column;gap:10px}
+.d-imgwrap{position:relative;border-radius:12px;overflow:hidden;background:var(--soft);aspect-ratio:1/1;width:100%;max-height:300px}
+.d-img{width:100%;height:100%;object-fit:cover;display:block}
+.d-head{display:flex;flex-direction:column;gap:2px}
+.d-name{font-size:19px;font-weight:800;letter-spacing:-.03em;line-height:1.3}
+.d-name .pspec{font-size:13px;font-weight:500;color:var(--muted)}
+.d-price{margin-top:4px}
+.d-price strong{font-size:22px}
+.d-price .pct{font-size:18px}
+.d-disc{font-size:11.5px;color:var(--muted);line-height:1.45}
+.d-rows{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.d-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:10px 12px;font-size:12.5px}
+.d-row + .d-row{border-top:1px solid var(--line)}
+.d-row span{color:var(--muted);flex:none}
+.d-row strong{font-weight:700;text-align:right}
+.d-row strong small{font-weight:500;color:var(--faint)}
+.d-foot-row{display:flex;align-items:center;gap:10px}
+.d-foot-row .stepper{background:var(--soft);box-shadow:none;flex:none}
+.d-foot-row .stepper .step,.d-foot-row .stepper .qty{color:var(--text)}
+.d-foot-row .stepper .step:active{background:rgba(128,128,128,.16)}
+.d-add{flex:1;min-width:0}
+
 /* ---------- branch sheet ---------- */
 .branch-list{display:flex;flex-direction:column;gap:8px}
 .branch-opt{display:flex;flex-direction:column;gap:3px;text-align:left;width:100%;min-height:44px;padding:12px 14px;border:1px solid var(--line2);border-radius:10px;background:var(--card);color:var(--text)}
 .branch-opt[aria-pressed="true"]{border-color:var(--text);box-shadow:inset 0 0 0 1px var(--text)}
-.bo-top{display:flex;align-items:center;gap:8px}
+.bo-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .bo-top strong{font-size:15px;font-weight:800}
 .bo-top .glyph{width:18px;height:18px;margin-left:auto;color:var(--accent)}
 .bo-meta{font-size:11.5px;color:var(--muted);line-height:1.45}
@@ -371,6 +411,7 @@ a{color:inherit;text-decoration:none}
 
 /* ---------- staff view ---------- */
 .staff-hdr{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+.demo-strip{max-width:var(--maxw);margin:0 auto;padding:5px 16px 0;font-size:10.5px;color:var(--muted);text-align:right;line-height:1.4}
 .staff-top{max-width:var(--maxw);margin:0 auto;height:52px;padding:0 12px 0 8px;display:flex;align-items:center;gap:6px}
 .back-btn{display:inline-flex;align-items:center;gap:1px;min-height:44px;padding:0 8px 0 4px;border:0;background:transparent;font-size:12.5px;font-weight:700;color:var(--text)}
 .back-btn .glyph{width:18px;height:18px}
@@ -386,6 +427,16 @@ a{color:inherit;text-decoration:none}
 .staff-sec{display:flex;flex-direction:column;gap:12px}
 .sec-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
 .sec-row h2{font-size:16px;font-weight:800;letter-spacing:-.02em}
+.store-tools{display:flex;gap:8px;flex-wrap:wrap}
+.store-tools .btn{flex:1;min-width:140px}
+.sum-toggle{width:100%;display:flex;align-items:center;gap:8px;min-height:48px;border:0;background:transparent;text-align:left;color:var(--text);padding:0}
+.sum-toggle .st-main{display:flex;flex-direction:column;gap:1px;min-width:0;align-items:flex-start}
+.sum-toggle strong{font-size:15px;font-weight:800;letter-spacing:-.01em}
+.sum-toggle small{font-size:11px;color:var(--muted)}
+.sum-toggle .st-total{margin-left:auto;font-size:14px;font-weight:800;white-space:nowrap}
+.sum-toggle .glyph{width:18px;height:18px;color:var(--muted);transition:transform .15s ease-out}
+.sum-toggle[aria-expanded="true"] .glyph{transform:rotate(180deg)}
+#settle-wrap{margin-top:6px}
 .settle .sec-row{margin-bottom:2px}
 .st-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:7px 0;border-top:1px solid var(--line)}
 .st-row:first-child{border-top:0}
@@ -403,15 +454,16 @@ a{color:inherit;text-decoration:none}
 .bb-head{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12px}
 .bb-head strong{font-weight:800}
 .bb-sum{margin-left:auto;font-weight:800;font-size:12.5px;white-space:nowrap}
-.items{display:flex;flex-direction:column;gap:4px}
+.items{display:flex;flex-direction:column;gap:6px}
 .ol{display:flex;flex-direction:column;gap:3px;min-width:0}
-.ol-main{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.ol-main{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 8px;align-items:center}
+.ol-info{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0}
 .ol-nm{font-size:12.5px;font-weight:600;line-height:1.35}
 .ol-qty{font-size:11.5px;color:var(--muted)}
-.ol-amt{margin-left:auto;font-weight:700;font-size:12.5px;white-space:nowrap}
+.ol-amt{justify-self:end;font-weight:700;font-size:12.5px;white-space:nowrap}
 .ol-amt.strike{text-decoration:line-through;color:var(--faint)}
 .ol.soldout .ol-nm{text-decoration:line-through;color:var(--muted)}
-.ol-edit{min-height:44px;padding:0 10px;font-size:11.5px;border-radius:8px;flex:none}
+.ol-edit{grid-column:2;justify-self:end;min-height:44px;padding:0 12px;font-size:11.5px;border-radius:8px;flex:none}
 .ol-chg{font-size:11px;font-weight:700;padding:4px 8px;border-radius:6px;align-self:flex-start;line-height:1.35}
 .ol-chg.amber{background:var(--amber-soft);color:var(--amber-text)}
 .ol-chg.red{background:var(--danger-soft);color:var(--danger-text)}
@@ -439,6 +491,17 @@ a{color:inherit;text-decoration:none}
 .cpick span{font-size:10px;color:var(--faint);line-height:1.3}
 .cpick[disabled]{opacity:.4}
 .cpick:active{background:var(--soft)}
+.oc-ex{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ol-ex-panel{display:flex;flex-direction:column;gap:8px;background:var(--soft);border-radius:10px;padding:10px 12px}
+.ol-ex-panel .chips{gap:6px}
+.ol-ex-panel .chip{background:var(--card);min-height:44px;padding:0 13px;font-size:12px}
+.ol-ex-panel .chip[aria-pressed="true"]{background:var(--black);color:var(--on-black)}
+.ol-ex-panel .fh{font-size:12.5px}
+.ol-ex-panel .wnote{margin-top:-2px}
+
+/* flash on new order */
+@keyframes flashPulse{0%{box-shadow:0 0 0 0 rgb(239 98 83 / 0)}35%{box-shadow:0 0 0 4px var(--accent)}100%{box-shadow:0 0 0 0 rgb(239 98 83 / 0)}}
+.ocard.flash{animation:flashPulse .8s ease-in-out 3;border-color:var(--accent)}
 
 /* courier */
 .courier-card{display:flex;flex-direction:column;gap:10px;min-width:0}
@@ -450,9 +513,9 @@ a{color:inherit;text-decoration:none}
 .pay-flag strong{display:block;font-size:13.5px;font-weight:800;line-height:1.35}
 .pay-flag span{display:block;font-size:11px;margin-top:2px;line-height:1.4;color:var(--muted)}
 .pay-flag.meet{background:var(--amber-soft);color:var(--amber-text)}
-.pay-flag.meet span{color:var(--amber-text);opacity:.85}
+.pay-flag.meet span{color:var(--amber-text);opacity:.88}
 .pay-flag.paid{background:var(--green-soft);color:var(--green-text)}
-.pay-flag.paid span{color:var(--green-text);opacity:.85}
+.pay-flag.paid span{color:var(--green-text);opacity:.88}
 .pay-flag.small strong{font-size:12px}
 .c-items{display:flex;flex-wrap:wrap;gap:4px 12px;background:var(--soft);border-radius:8px;padding:9px 12px;font-size:11.5px;color:var(--text2)}
 .c-items span{white-space:nowrap}
@@ -470,14 +533,14 @@ a{color:inherit;text-decoration:none}
 .c-legend{display:flex;gap:8px;align-items:flex-start;font-size:11.5px;color:var(--muted);line-height:1.45;background:var(--soft);border-radius:8px;padding:10px 12px;margin-top:2px}
 .c-legend .glyph{width:16px;height:16px;margin-top:2px}
 
-.toast{position:fixed;left:50%;bottom:calc(128px + var(--safe-b));transform:translateX(-50%);background:var(--black);color:var(--on-black);padding:10px 16px;border-radius:999px;font-size:12px;font-weight:700;z-index:70;max-width:calc(100vw - 32px);text-align:center;box-shadow:var(--shadow)}
+.toast{position:fixed;left:50%;bottom:calc(128px + var(--safe-b));transform:translateX(-50%);background:var(--black);color:var(--on-black);padding:10px 16px;border-radius:999px;font-size:12px;font-weight:700;z-index:80;max-width:calc(100vw - 32px);text-align:center;box-shadow:var(--shadow)}
 .empty-aside{font-size:12px;line-height:1.55;text-align:center;padding:16px 12px;color:var(--muted);background:var(--soft);border-radius:8px}
 
 @media (min-width:700px){
   .overlay{justify-content:center;align-items:center;padding:24px}
   .sheet{border-radius:16px;max-height:88vh}
   .sheet-head{padding-top:16px}
-  .toast{bottom:28px}
+  .toast{bottom:calc(130px + var(--safe-b))}
   #store-orders, #courier-orders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
   #store-orders > .empty-box, #courier-orders > .empty-box{grid-column:1 / -1}
 }
@@ -516,32 +579,28 @@ a{color:inherit;text-decoration:none}
   <symbol id="glyph-tag" viewBox="0 0 24 24"><path d="M20.6 13.4l-7.2 7.2a2 2 0 01-2.8 0L3 13V3h10l7.6 7.6a2 2 0 010 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></symbol>
   <symbol id="glyph-percent" viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="6.8" cy="6.8" r="2.2"/><circle cx="17.2" cy="17.2" r="2.2"/></symbol>
   <symbol id="glyph-cup" viewBox="0 0 24 24"><path d="M5 10h14l-1.5 8.5a2 2 0 01-2 1.5H8.5a2 2 0 01-2-1.5L5 10zM8 10c0-2.8 1.8-5 4-5s4 2.2 4 5M12 3v1.5"/></symbol>
-  <symbol id="glyph-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-14 14zM5 19c3-5 6-8 10-10"/></symbol>
-  <symbol id="glyph-fish" viewBox="0 0 24 24"><path d="M3 12c3-4 7-5 10-3l5-3-1.5 6 1.5 6-5-3c-3 2-7 1-10-3z"/><circle cx="8.5" cy="11.5" r=".6"/></symbol>
-  <symbol id="glyph-egg" viewBox="0 0 24 24"><path d="M12 3c4 0 7 5 7 10a7 7 0 01-14 0c0-5 3-10 7-10z"/></symbol>
-  <symbol id="glyph-bottle" viewBox="0 0 24 24"><path d="M10 3h4v3l1.5 2.5V19a1 1 0 01-1 1h-5a1 1 0 01-1-1V8.5L10 6zM10 12h4"/></symbol>
+  <symbol id="glyph-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
   <symbol id="glyph-store" viewBox="0 0 24 24"><path d="M4 9l1.2-4h13.6L20 9M5 9v11h14V9M9 20v-6h6v6"/></symbol>
   <symbol id="glyph-navigation" viewBox="0 0 24 24"><path d="M12 3l7 18-7-4-7 4 7-18z"/></symbol>
   <symbol id="glyph-camera" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></symbol>
-  <symbol id="glyph-credit-card" viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 10h18M7 15h4"/></symbol>
   <symbol id="glyph-snow" viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/></symbol>
   <symbol id="glyph-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-  <symbol id="glyph-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></symbol>
-  <symbol id="glyph-phone" viewBox="0 0 24 24"><path d="M6 3h4l1.5 4-2.5 1.5a11 11 0 005.5 5.5L16 11.5 20 13v4a2 2 0 01-2 2C10 19 5 14 4 5a2 2 0 012-2z"/></symbol>
+  <symbol id="glyph-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 1112 0v5l1.5 2h-15zM10 20a2 2 0 004 0"/></symbol>
 </svg>
 
 <!-- ================= 고객 앱 ================= -->
 <div id="view-customer">
   <header class="hdr">
     <div class="hdr-in">
-      <button type="button" class="brand" data-act="go-tab" data-tab="home" aria-label="세계로마트 × 과일양품 홈">
-        <span class="wm">SEGYERO</span><span class="x">×</span><span class="gy">과일양품</span>
+      <button type="button" class="brand" data-act="go-tab" data-tab="home" aria-label="세계로마트 홈">
+        <span class="b-sub">과일양품과 함께</span>
+        <span class="b-main">세계로마트</span>
       </button>
       <button type="button" class="branch-btn" id="branch-btn" data-act="open-branch" aria-haspopup="dialog" aria-label="지점 선택">
         <span id="branch-name">다산점</span><svg class="glyph" aria-hidden="true"><use href="#glyph-chevron-down"></use></svg>
       </button>
       <span class="hdr-sp"></span>
-      <button type="button" class="staff-chip" data-act="open-staff">매장·기사</button>
+      <button type="button" class="staff-chip" data-act="open-staff">직원·기사 시연</button>
     </div>
     <nav class="cattabs" id="cattabs" role="tablist" aria-label="카테고리"></nav>
   </header>
@@ -552,11 +611,11 @@ a{color:inherit;text-decoration:none}
       <div class="hero-wrap" id="hero-wrap">
         <div class="hero">
           <div class="hero-txt">
-            <span class="hero-eyebrow">세계로마트 × 과일양품</span>
+            <span class="hero-eyebrow" id="hero-eyebrow">세계로마트 다산점 × 과일양품</span>
             <h1>오늘 장보기,<br>빙수까지 한 번에</h1>
             <p>세계로마트 전단과 과일양품 생과일빙수를 함께 받아보세요</p>
             <button type="button" class="hero-btn" data-act="go-tab" data-tab="deals">오늘 전단 보기</button>
-            <div class="hero-chips"><span>자동로그인 · 코드입력 없음</span><span>지점별 전단 즉시 오픈</span></div>
+            <div class="hero-chips"><span id="hero-chip-demo">시연용 · 실제 주문·결제 없음</span><span id="hero-chip-branch">다산점 2027년 5월 오픈 예정</span></div>
           </div>
           <img class="hero-img" src="img/strawberry.jpg" alt="" width="480" height="360">
         </div>
@@ -572,6 +631,12 @@ a{color:inherit;text-decoration:none}
           </span>
           <span class="xban-go" aria-hidden="true"><svg class="glyph"><use href="#glyph-arrow-right"></use></svg></span>
         </button>
+      </div>
+
+      <div class="searchbar" role="search">
+        <svg class="glyph" aria-hidden="true"><use href="#glyph-search"></use></svg>
+        <input class="s-input" id="home-search" type="search" inputmode="search" enterkeyhint="search" placeholder="상품명 · 카테고리 · 태그 검색" aria-label="상품 검색" autocomplete="off">
+        <button type="button" class="s-clear" data-act="clear-search" aria-label="검색어 지우기" hidden><svg class="glyph" aria-hidden="true"><use href="#glyph-x"></use></svg></button>
       </div>
 
       <section class="sec" id="home-mart-sec">
@@ -598,6 +663,11 @@ a{color:inherit;text-decoration:none}
         <h2>세계로마트 <span id="deals-branch">다산점</span> 전단·특가</h2>
         <p>지점을 고르면 이번 주 전단이 바로 열려요</p>
       </div>
+      <div class="searchbar" role="search">
+        <svg class="glyph" aria-hidden="true"><use href="#glyph-search"></use></svg>
+        <input class="s-input" id="deals-search" type="search" inputmode="search" enterkeyhint="search" placeholder="전단 상품 검색 (상품명 · 카테고리 · 태그)" aria-label="전단 상품 검색" autocomplete="off">
+        <button type="button" class="s-clear" data-act="clear-search" aria-label="검색어 지우기" hidden><svg class="glyph" aria-hidden="true"><use href="#glyph-x"></use></svg></button>
+      </div>
       <div class="chips" id="deal-chips" role="group" aria-label="전단 필터" style="margin-top:10px"></div>
       <div class="pgrid" id="deal-grid"></div>
     </section>
@@ -612,6 +682,7 @@ a{color:inherit;text-decoration:none}
           <p id="gyp-src"></p>
         </div>
       </div>
+      <div id="gyp-zone"></div>
       <div class="pgrid" id="gyp-grid"></div>
     </section>
 
@@ -632,7 +703,7 @@ a{color:inherit;text-decoration:none}
 
   <button type="button" class="floatbar" id="floatbar" data-act="open-sheet" hidden>
     <span class="fb-left"><strong id="fb-count">0개</strong> · <span id="fb-total">0원</span></span>
-    <span class="fb-go">주문하기</span>
+    <span class="fb-go">장바구니 보기</span>
   </button>
 
   <nav class="tabbar" aria-label="하단 메뉴">
@@ -649,6 +720,7 @@ a{color:inherit;text-decoration:none}
 <!-- ================= 매장 접수 · 배달사원 ================= -->
 <div id="view-staff" hidden>
   <header class="staff-hdr">
+    <div class="demo-strip">이 기기(브라우저)에만 저장되며 다른 기기와 연동되지 않습니다 · 시연용</div>
     <div class="staff-top">
       <button type="button" class="back-btn" data-act="back-customer"><svg class="glyph" aria-hidden="true"><use href="#glyph-chevron-left"></use></svg>고객 앱으로</button>
       <span class="staff-title" id="staff-title">매장 접수</span>
@@ -661,10 +733,20 @@ a{color:inherit;text-decoration:none}
   </header>
   <main class="staff-main">
     <section id="view-store" class="staff-sec">
+      <div class="store-tools">
+        <button type="button" class="btn line" id="sound-toggle" data-act="toggle-sound" aria-pressed="false">알림음 OFF</button>
+        <button type="button" class="btn accent" data-act="sim-new-order">시연 새 주문 1건 받기</button>
+      </div>
       <section class="card settle" aria-labelledby="settle-h">
-        <div class="sec-row"><h2 id="settle-h">정산 예정액</h2><span class="tiny faint">테스트 결제 · 변경 반영</span></div>
-        <div id="settle-grid"></div>
-        <div class="settle-note">세계로마트 지점과 과일양품은 사업자가 달라 계좌·승인이 분리 정산됩니다.</div>
+        <button type="button" class="sum-toggle" id="sum-toggle" data-act="toggle-summary" aria-expanded="false" aria-controls="settle-wrap">
+          <span class="st-main"><strong id="settle-h">오늘 합산 요약</strong><small>마트 지점별 매출 + 과일양품 매출 + 합계</small></span>
+          <span class="st-total" id="sum-total">0원</span>
+          <svg class="glyph" aria-hidden="true"><use href="#glyph-chevron-down"></use></svg>
+        </button>
+        <div id="settle-wrap" hidden>
+          <div id="settle-grid"></div>
+          <div class="settle-note">세계로마트 지점과 과일양품은 사업자가 달라 계좌·승인이 분리 정산됩니다 · 상품 금액 기준(배달비 제외) · 시연용 테스트 결제</div>
+        </div>
       </section>
       <div class="sec-row">
         <div class="chips" id="store-branch-chips" role="group" aria-label="지점 필터"></div>
@@ -677,11 +759,11 @@ a{color:inherit;text-decoration:none}
       <section class="card">
         <div class="sec-row"><h2>배달사원</h2><span class="tiny faint">매장 배달사원 직접 배송</span></div>
         <div class="chips" id="courier-chips" role="group" aria-label="배달사원 선택" style="margin-top:10px"></div>
-        <div class="c-legend"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg><span>배정된 주문은 <strong>배달 출발</strong> → 사진 첨부 → <strong>사진과 함께 배달 완료</strong> 순서로 처리해요. 결과는 고객 앱 주문내역과 매장 접수에 바로 반영됩니다.</span></div>
+        <div class="c-legend"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg><span>배정된 주문은 <strong>배달 출발</strong> → 사진 첨부 → <strong>사진과 함께 배달 완료</strong> 순서로 처리해요. 배달이 안 되면 <strong>배달 실패</strong>로 사유·후속 조치를 기록해요. 결과는 고객 앱 주문내역과 매장 접수에 바로 반영됩니다.</span></div>
       </section>
       <div class="sec-row"><h2>배정된 배달</h2><span class="tiny faint" id="courier-count"></span></div>
       <div id="courier-orders" class="stack" style="gap:12px"></div>
-      <div class="sec-row"><h2>완료된 배달</h2></div>
+      <div class="sec-row"><h2>완료·실패 처리</h2></div>
       <div class="card done-card" id="courier-done"></div>
     </section>
   </main>
@@ -712,6 +794,19 @@ a{color:inherit;text-decoration:none}
   </section>
 </div>
 
+<!-- ================= 상품 상세 시트 ================= -->
+<div class="overlay" id="detail-overlay" hidden>
+  <div class="scrim" data-act="close-detail"></div>
+  <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="detail-title" tabindex="-1">
+    <header class="sheet-head">
+      <h2 id="detail-title">상품 정보</h2>
+      <button type="button" class="icon-btn" data-act="close-detail" aria-label="닫기"><svg class="glyph" aria-hidden="true"><use href="#glyph-x"></use></svg></button>
+    </header>
+    <div class="sheet-body" id="detail-body"></div>
+    <footer class="sheet-foot" id="detail-foot"></footer>
+  </section>
+</div>
+
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
 <script>
@@ -729,14 +824,16 @@ a{color:inherit;text-decoration:none}
   const pad2 = (n) => String(n).padStart(2, '0');
   const nowTime = (d) => pad2((d || new Date()).getHours()) + ':' + pad2((d || new Date()).getMinutes());
   const rnd4 = () => String(Math.floor(1000 + Math.random() * 9000));
+  const fmtKg = (w) => { const v = Math.round((w || 0) * 10) / 10; return String(v).replace('.', '.') + 'kg'; };
 
-  // storage — v2 namespace (seg_v2_) so old v1 data never collides
-  const NS = 'seg_v2_';
+  // storage — v3 namespace (seg_v3_) so old v1/v2 data never collides
+  const NS = 'seg_v3_';
   const lsGet = (k) => { try { return localStorage.getItem(NS + k); } catch (e) { return null; } };
   const lsSet = (k, v) => { try { localStorage.setItem(NS + k, String(v)); } catch (e) {} };
   const lsDel = (k) => { try { localStorage.removeItem(NS + k); } catch (e) {} };
   const ssGet = (k) => { try { return sessionStorage.getItem(NS + k); } catch (e) { return null; } };
   const ssSet = (k, v) => { try { sessionStorage.setItem(NS + k, String(v)); } catch (e) {} };
+  const ssDel = (k) => { try { sessionStorage.removeItem(NS + k); } catch (e) {} };
 
   // ---------- data ----------
   const BRANCHES = {
@@ -775,36 +872,59 @@ a{color:inherit;text-decoration:none}
   };
   const DEFAULT_ADDR = '서울 강동구 명일동 ○○아파트 101동 1203호 (시연 주소)';
 
-  // 세계로마트 마트 상품 12종 (시연용 예시가 · 면세/과세 구분 예시)
-  const CAT_NAME = { all: '전체', fruitveg: '과일·채소', meat: '정육', seafood: '수산', dairy: '유제품·계란', etc: '음료·생필품' };
+  // 시연 예시 기준 — 최소주문·배달비
+  const DELIVERY = { minOrder: 15000, fee: 3000, freeFrom: 30000 };
+  const REJECT_REASONS = [['stock', '재고 소진'], ['deliver', '배달 불가'], ['customer', '고객 요청'], ['etc', '기타']];
+  const FAIL_REASONS = [['absent', '부재'], ['pay', '결제 거부'], ['broken', '파손']];
+  const FAIL_ACTIONS = [['redeliver', '재배달'], ['return', '반송'], ['dispose', '폐기']];
+  const ALT_MODES = [
+    ['swap', '대체 상품 허용', '추천', '품절 시 비슷한 상품으로 바꿔 배송해요 · 차액은 시연 기준으로 정산'],
+    ['refund', '부분 환불 요청', '환불', '품절된 상품만 빼고 부분 환불해요']
+  ];
+  const HEAVY_KG = 10;
+
+  // 세계로마트 마트 상품 18종 (시연용 예시가 · 면세/과세 구분 예시)
+  const CAT_NAME = { all: '전체', fruitveg: '과일·채소', meat: '정육', seafood: '수산', dairy: '유제품·계란', etc: '생필품' };
   const MART_ITEMS = [
-    { id: 'melon', cat: 'fruitveg', brand: '세계로 신선', name: '성주 꿀참외', spec: '1.2kg', price: 9800, was: 12900, badge: '오늘 전단', badgeShort: '전단', tax: '면세', weight: 1200, wstep: 60, img: 'img/mart_melon.jpg',
+    { id: 'melon', cat: 'fruitveg', brand: '세계로 신선', name: '성주 꿀참외', spec: '1.2kg', price: 9800, was: 12900, badge: '오늘 전단', badgeShort: '전단', tax: '면세', weight: 1200, wstep: 60, weightKg: 1.2, origin: '경북 성주', img: 'img/mart_melon.jpg',
       alt: { name: '성주 꿀참외 (특품) 1.2kg', price: 10900 } },
-    { id: 'citrus', cat: 'fruitveg', brand: '세계로 신선', name: '제주 하우스 감귤', spec: '3kg', price: 15800, was: 21900, badge: '특가', badgeShort: '특가', tax: '면세', img: 'img/mart_citrus.jpg',
+    { id: 'citrus', cat: 'fruitveg', brand: '세계로 신선', name: '제주 하우스 감귤', spec: '3kg', price: 15800, was: 21900, badge: '특가', badgeShort: '특가', tax: '면세', weightKg: 3, origin: '제주', img: 'img/mart_citrus.jpg',
       alt: { name: '제주 노지 감귤 3kg', price: 13900 } },
-    { id: 'apple', cat: 'fruitveg', brand: '세계로 신선', name: '청송 부사 사과', spec: '4입', price: 7500, was: 9900, badge: '오늘 전단', badgeShort: '전단', tax: '면세', img: 'img/mart_apple.jpg',
+    { id: 'apple', cat: 'fruitveg', brand: '세계로 신선', name: '청송 부사 사과', spec: '4입', price: 7500, was: 9900, badge: '오늘 전단', badgeShort: '전단', tax: '면세', weightKg: 1.2, origin: '경북 청송', img: 'img/mart_apple.jpg',
       alt: { name: '청송 시나노골드 사과 4입', price: 7900 } },
-    { id: 'tomato', cat: 'fruitveg', brand: '세계로 신선', name: '대저 토마토', spec: '1kg', price: 8900, was: 12700, badge: '마감 30%', badgeShort: '마감', tax: '면세', img: 'img/mart_tomato.jpg',
+    { id: 'tomato', cat: 'fruitveg', brand: '세계로 신선', name: '대저 토마토', spec: '1kg', price: 8900, was: 12700, badge: '마감 30%', badgeShort: '마감', tax: '면세', weightKg: 1, origin: '부산 대저', img: 'img/mart_tomato.jpg',
       alt: { name: '방울토마토 500g', price: 7900 } },
-    { id: 'beef', cat: 'meat', brand: '세계로 한우', name: '한우 1등급 등심', spec: '500g', price: 59800, was: 69800, badge: '오늘 전단', badgeShort: '전단', tax: '면세', weight: 500, wstep: 25, img: 'img/mart_beef.jpg',
+    { id: 'greenonion', cat: 'fruitveg', brand: '세계로 신선', name: '깐 대파', spec: '1단 500g', price: 2980, was: 3980, badge: '오늘 전단', badgeShort: '전단', tax: '면세', weightKg: 0.5, origin: '국내산', kw: '대파 파', img: 'img/mart_greenonion.jpg',
+      alt: { name: '쪽파 한 단', price: 2480 } },
+    { id: 'beef', cat: 'meat', brand: '세계로 한우', name: '한우 1등급 등심', spec: '500g', price: 59800, was: 69800, badge: '오늘 전단', badgeShort: '전단', tax: '면세', weight: 500, wstep: 25, weightKg: 0.5, origin: '국내산', img: 'img/mart_beef.jpg',
       alt: { name: '한우 2등급 등심 500g', price: 49800 } },
-    { id: 'pork', cat: 'meat', brand: '세계로 정육', name: '국내산 생삼겹살', spec: '600g', price: 19800, was: 28300, badge: '마감 30%', badgeShort: '마감', tax: '면세', weight: 600, wstep: 30, img: 'img/mart_pork.jpg',
+    { id: 'pork', cat: 'meat', brand: '세계로 정육', name: '국내산 생삼겹살', spec: '600g', price: 19800, was: 28300, badge: '마감 30%', badgeShort: '마감', tax: '면세', weight: 600, wstep: 30, weightKg: 0.6, origin: '국내산', img: 'img/mart_pork.jpg',
       alt: { name: '국내산 생목살 600g', price: 18900 } },
-    { id: 'abalone', cat: 'seafood', brand: '세계로 수산', name: '완도 활전복', spec: '5미', price: 12000, was: 16000, badge: '특가', badgeShort: '특가', tax: '면세', weight: 250, wstep: 10, img: 'img/mart_abalone.jpg',
+    { id: 'chicken', cat: 'meat', brand: '세계로 정육', name: '국내산 냉장 닭볶음탕용', spec: '1kg', price: 6900, was: 9900, badge: '마감 30%', badgeShort: '마감', tax: '면세', weight: 1000, wstep: 50, weightKg: 1, origin: '국내산', kw: '닭 닭고기 닭도리탕', img: 'img/mart_chicken.jpg',
+      alt: { name: '국내산 냉장 닭도리탕용 800g', price: 5900 } },
+    { id: 'abalone', cat: 'seafood', brand: '세계로 수산', name: '완도 활전복', spec: '5미', price: 12000, was: 16000, badge: '특가', badgeShort: '특가', tax: '면세', weight: 250, wstep: 10, weightKg: 0.25, origin: '전남 완도', img: 'img/mart_abalone.jpg',
       alt: { name: '완도 전복 (냉동) 5미', price: 9900 } },
-    { id: 'salmon', cat: 'seafood', brand: '세계로 수산', name: '노르웨이 생연어', spec: '300g', price: 13800, was: 16900, badge: '오늘 전단', badgeShort: '전단', tax: '면세', img: 'img/mart_salmon.jpg',
+    { id: 'salmon', cat: 'seafood', brand: '세계로 수산', name: '노르웨이 생연어', spec: '300g', price: 13800, was: 16900, badge: '오늘 전단', badgeShort: '전단', tax: '면세', weightKg: 0.3, origin: '노르웨이', img: 'img/mart_salmon.jpg',
       alt: { name: '노르웨이 훈제연어 300g', price: 15900 } },
-    { id: 'eggs', cat: 'dairy', brand: '세계로 신선', name: '무항생제 특란', spec: '30구', price: 7200, was: 10300, badge: '마감 30%', badgeShort: '마감', tax: '면세', img: 'img/mart_eggs.jpg',
+    { id: 'eggs', cat: 'dairy', brand: '세계로 신선', name: '무항생제 특란', spec: '30구', price: 7200, was: 10300, badge: '마감 30%', badgeShort: '마감', tax: '면세', weightKg: 1.7, origin: '국내산', kw: '계란 달걀', caution: ['파손 주의'], img: 'img/mart_eggs.jpg',
       alt: { name: '무항생제 특란 15구', price: 4200 } },
-    { id: 'milk', cat: 'dairy', brand: '세계로 신선', name: '서울우유 흰우유', spec: '1L', price: 3400, tax: '과세', img: 'img/mart_milk.jpg',
+    { id: 'milk', cat: 'dairy', brand: '세계로 신선', name: '서울우유 흰우유', spec: '1L', price: 3400, tax: '과세', weightKg: 1.03, origin: '국내산', img: 'img/mart_milk.jpg',
       alt: { name: '서울우유 저지방 1L', price: 3400 } },
-    { id: 'water', cat: 'etc', brand: '세계로 데일리', name: '삼다수 2L×6입', spec: '2L×6', price: 5400, was: 6600, badge: '특가', badgeShort: '특가', tax: '과세', img: 'img/mart_water.jpg',
+    { id: 'tofu', cat: 'dairy', brand: '세계로 신선', name: '국산 찌개용 두부', spec: '300g', price: 1980, tax: '면세', weightKg: 0.35, origin: '국내산 (대두 국내산)', kw: '두부 찌개', img: 'img/mart_tofu.jpg',
+      alt: { name: '국산 부침용 두부 300g', price: 1980 } },
+    { id: 'water', cat: 'etc', brand: '세계로 데일리', name: '삼다수 2L×6입', spec: '2L×6', price: 5400, was: 6600, badge: '특가', badgeShort: '특가', tax: '과세', weightKg: 12, origin: '제주', kw: '생수 물 미네랄', img: 'img/mart_water.jpg',
       alt: { name: '삼다수 500ml×12입', price: 5900 } },
-    { id: 'cola', cat: 'etc', brand: '세계로 데일리', name: '코카콜라 1.5L', spec: '1.5L', price: 3200, was: 3800, badge: '오늘 전단', badgeShort: '전단', tax: '과세', img: 'img/mart_cola.jpg',
-      alt: { name: '칠성사이다 1.5L', price: 2900 } }
+    { id: 'cola', cat: 'etc', brand: '세계로 데일리', name: '코카콜라 1.5L', spec: '1.5L', price: 3200, was: 3800, badge: '오늘 전단', badgeShort: '전단', tax: '과세', weightKg: 1.6, origin: '국내산', kw: '탄산 음료', img: 'img/mart_cola.jpg',
+      alt: { name: '칠성사이다 1.5L', price: 2900 } },
+    { id: 'ramen', cat: 'etc', brand: '세계로 데일리', name: '매운 봉지라면 5입', spec: '멀티팩', price: 4300, tax: '과세', weightKg: 0.6, origin: '국내산', kw: '라면 분식', img: 'img/mart_ramen.jpg',
+      alt: { name: '순한 봉지라면 5입', price: 4300 } },
+    { id: 'rice', cat: 'etc', brand: '세계로 신선', name: '국산 백미 10kg', spec: '', price: 32900, was: 35900, badge: '특가', badgeShort: '특가', tax: '면세', weightKg: 10, origin: '국내산', kw: '쌀 쌀포대 백미 쌀가게', heavyTag: '중량물 10kg', img: 'img/mart_rice.jpg',
+      alt: { name: '국산 백미 5kg', price: 17900 } },
+    { id: 'tissue', cat: 'etc', brand: '세계로 데일리', name: '3겹 천연펄프 화장지', spec: '30롤', price: 19900, was: 24900, badge: '특가', badgeShort: '특가', tax: '과세', weightKg: 6, origin: '국내산', kw: '휴지 화장지 티슈', img: 'img/mart_tissue.jpg',
+      alt: { name: '3겹 화장지 20롤', price: 13900 } }
   ];
 
-  // 과일양품 실제 메뉴 9종 — 쿠팡이츠 판매가 그대로
+  // 과일양품 실제 메뉴 9종 — 쿠팡이츠 판매가 그대로 (무변경)
   const GYP_ITEMS = [
     { id: 'strawberry', name: '빼곡한 딸기빙수', price: 23000, tax: '과세', img: 'img/strawberry.jpg', desc: '제철 생딸기(설향)를 빼곡하게 올리고 큐브치즈와 연유로 마무리한 대표 생과일 빙수.' },
     { id: 'injeolmi', name: '인절미 팥빙수', price: 13000, tax: '과세', img: 'img/injeolmi.jpg', desc: '수제 저당팥과 고소한 콩고물, 쫄깃한 인절미떡의 클래식 조합.' },
@@ -816,6 +936,7 @@ a{color:inherit;text-decoration:none}
     { id: 'cheese', name: '큐브치즈폭탄빙수', price: 18500, tax: '과세', img: 'img/cheese.jpg', desc: '부드러운 큐브치즈와 바삭한 치즈 크럼블, 카라멜 시럽이 어우러진 빙수.' },
     { id: 'milk_ice', name: '눈꽃우유얼음(토핑X)', price: 9000, tax: '과세', img: 'img/milk_ice.jpg', desc: '직접 만든 부드러운 눈꽃 우유얼음 그대로. 토핑 없이 담았습니다.' }
   ];
+  const GYP_WEIGHT_KG = 0.6;
 
   const PAY_OPTS = [
     { id: 'card', name: '신용·체크카드', tag: '테스트 승인', desc: '사업자별 승인번호가 따로 만들어지는 시뮬레이션 결제' },
@@ -834,16 +955,25 @@ a{color:inherit;text-decoration:none}
     staff: ssGet('ui:staff') || 'store',
     tab: 'home',
     cat: 'all',
+    q: '',
     dealFilter: 'all',
     branch: ssGet('ui:branch') || 'dasan',
     storeBranch: ssGet('ui:storeBranch') || 'all',
     courier: ssGet('ui:courier') || 'myeongil',
+    soundOn: ssGet('ui:sound') === '1',
+    sumOpen: false,
     cart: { mart: {}, gyp: {} },
     orders: [],
     sheetOpen: false,
     branchSheetOpen: false,
-    sheet: { slot: 0, pay: 'card', sub: 'card', addr: DEFAULT_ADDR, gate: '1234#', memo: '', far: false, demoOpen: false },
+    detail: null,
+    sheet: { slot: 0, pay: 'card', sub: 'card', addr: DEFAULT_ADDR, gate: '1234#', memo: '', far: false, demoOpen: false, altMode: 'swap' },
     editing: null,
+    rejectOpen: null,
+    rejectReason: 'stock',
+    failOpen: null,
+    failReason: null,
+    failAction: null,
     toastTimer: null
   };
   if (!BRANCHES[state.branch]) state.branch = 'dasan';
@@ -858,6 +988,18 @@ a{color:inherit;text-decoration:none}
   const hasKind = (o, kind) => o.items.some((x) => x.kind === kind);
   const combineOK = (o) => BRANCHES[o.branch].zone === 'combine' && hasKind(o, 'mart') && hasKind(o, 'gyp');
   const pctOf = (it) => (it.was ? Math.round((1 - it.price / it.was) * 100) : 0);
+  const weightKgOf = (kind, it) => (kind === 'mart' ? (Number(it.weightKg) || 0) : GYP_WEIGHT_KG);
+  const hasEggs = (o) => o.items.some((x) => x.kind === 'mart' && (itemById('mart', x.id) || {}).caution && (itemById('mart', x.id).caution || []).indexOf('파손 주의') >= 0);
+
+  // spec dedupe — name 에 이미 들어 있는 규격 토큰은 다시 표시하지 않음
+  const normSpec = (s) => String(s || '').toLowerCase().replace(/\s+/g, '');
+  function shownSpec(it) {
+    const sp = it.spec || '';
+    if (!sp) return '';
+    const n = normSpec(it.name);
+    const rest = sp.split(/\s+/).filter((t) => t && n.indexOf(normSpec(t)) < 0);
+    return rest.join(' ');
+  }
 
   function payLabelFull(p) {
     if (p.method === 'meet') return '만나서 결제(' + ({ card: '카드단말기', cash: '현금', gift: '지역상품권' }[p.sub] || '현장') + ')';
@@ -871,12 +1013,13 @@ a{color:inherit;text-decoration:none}
     ['mart', 'gyp'].forEach((k) => { const a = o.approvals && o.approvals[k]; if (a && a.approval) out.push(a.approval); });
     return out.join(' · ');
   }
+  const altModeLabel = (m) => (m === 'refund' ? '부분 환불 요청' : '대체 상품 허용');
 
   // ---------- order math ----------
   function unitPrice(it) {
     if (it.change) {
-      if (it.change.type === 'soldout') return 0;
-      if (it.change.type === 'swap' || it.change.type === 'weight') return it.change.price;
+      if (it.change.type === 'soldout' || it.change.type === 'refund') return 0;
+      if (it.change.type === 'swap' || it.change.type === 'swap_pending' || it.change.type === 'weight') return it.change.price;
     }
     return it.price;
   }
@@ -886,6 +1029,8 @@ a{color:inherit;text-decoration:none}
     o.items.forEach((it) => { const a = lineAmount(it); if (it.kind === 'mart') mart += a; else gyp += a; });
     return { mart: mart, gyp: gyp, total: mart + gyp };
   }
+  const feeOf = (o) => (o.deliveryFee == null ? (totals(o).mart >= DELIVERY.freeFrom ? 0 : DELIVERY.fee) : o.deliveryFee);
+  const payableOf = (o) => totals(o).total + feeOf(o);
   function taxOfRows(rows) {
     let free = 0, taxable = 0;
     rows.forEach((r) => { if (r.it.tax === '면세') free += r.amount; else taxable += r.amount; });
@@ -896,6 +1041,14 @@ a{color:inherit;text-decoration:none}
     if (t.free) parts.push('면세 ' + won(t.free));
     if (t.taxable) parts.push('과세 ' + won(t.taxable));
     return parts.join(' · ');
+  }
+  function orderWeightKg(o) {
+    let w = 0;
+    o.items.forEach((it) => {
+      const b = itemById(it.kind, it.id) || {};
+      w += weightKgOf(it.kind, b) * it.qty;
+    });
+    return Math.round(w * 10) / 10;
   }
 
   // ---------- cart ----------
@@ -916,6 +1069,19 @@ a{color:inherit;text-decoration:none}
     });
     state.cart = cart;
   }
+  function cartCountOf(branchId) {
+    let n = 0;
+    ['mart', 'gyp'].forEach((kind) => {
+      const prefix = NS + 'cart:' + kind + ':' + branchId + ':';
+      try {
+        for (let i = 0; i < localStorage.length; i++) {
+          const k = localStorage.key(i);
+          if (k && k.indexOf(prefix) === 0) n += parseInt(localStorage.getItem(k) || '0', 10) || 0;
+        }
+      } catch (e) {}
+    });
+    return n;
+  }
   function setQty(kind, id, qty) {
     const q = Math.max(0, Math.min(99, qty | 0));
     const key = 'cart:' + kind + ':' + state.branch + ':' + id;
@@ -926,7 +1092,7 @@ a{color:inherit;text-decoration:none}
   function cartSummary() {
     const br = BRANCHES[state.branch];
     const rows = { mart: [], gyp: [] };
-    let mart = 0, gyp = 0, count = 0;
+    let mart = 0, gyp = 0, count = 0, weightKg = 0;
     ['mart', 'gyp'].forEach((kind) => {
       Object.keys(state.cart[kind]).forEach((id) => {
         const it = itemById(kind, id);
@@ -935,19 +1101,24 @@ a{color:inherit;text-decoration:none}
         const amount = it.price * q;
         rows[kind].push({ it: it, q: q, amount: amount });
         count += q;
+        weightKg += weightKgOf(kind, it) * q;
         if (kind === 'mart') mart += amount; else gyp += amount;
       });
     });
     const hasMart = rows.mart.length > 0, hasGyp = rows.gyp.length > 0;
-    return { rows: rows, mart: mart, gyp: gyp, total: mart + gyp, count: count, hasMart: hasMart, hasGyp: hasGyp, combine: br.zone === 'combine' && hasMart && hasGyp };
+    const fee = mart >= DELIVERY.freeFrom ? 0 : DELIVERY.fee;
+    const shortfall = hasMart ? Math.max(0, DELIVERY.minOrder - mart) : 0;
+    weightKg = Math.round(weightKg * 10) / 10;
+    return {
+      rows: rows, mart: mart, gyp: gyp, total: mart + gyp, fee: fee, payable: mart + gyp + fee,
+      count: count, hasMart: hasMart, hasGyp: hasGyp, combine: br.zone === 'combine' && hasMart && hasGyp,
+      shortfall: shortfall, weightKg: weightKg, heavy: weightKg >= HEAVY_KG
+    };
   }
 
   // ---------- orders persistence ----------
   function saveOrder(o) { lsSet('order:' + o.id, JSON.stringify(o)); }
-  function persistOrder(o) {
-    if (o.sample) state.orders.filter((x) => x.sample).forEach(saveOrder);
-    else saveOrder(o);
-  }
+  function persistOrder(o) { if (o.sample) state.orders.filter((x) => x.sample).forEach(saveOrder); else saveOrder(o); }
   function loadOrders() {
     const list = [];
     try {
@@ -966,7 +1137,7 @@ a{color:inherit;text-decoration:none}
     return { kind: kind, id: id, name: b.name, qty: qty, price: b.price, tax: b.tax, change: change || null };
   }
 
-  // 시연용 샘플 주문 2건 — 저장된 seg_v2_order:* 가 없을 때만 메모리에 표시 (페이지 로드 시 저장 안 함)
+  // 시연용 샘플 주문 2건 — 저장된 seg_v3_order:* 가 없을 때만 메모리에 표시
   function seedOrders() {
     const now = new Date();
     const mmdd = pad2(now.getMonth() + 1) + pad2(now.getDate());
@@ -980,6 +1151,7 @@ a{color:inherit;text-decoration:none}
       payment: { method: 'meet', sub: 'card' },
       items: [makeItem('mart', 'eggs', 1), makeItem('mart', 'milk', 1), makeItem('mart', 'water', 1), makeItem('gyp', 'injeolmi', 1)],
       initialTotal: 7200 + 3400 + 5400 + 13000,
+      deliveryFee: 3000, altMode: 'swap', weightKg: 15.3, eggPack: false, altApproval: null, cancel: null, fail: null,
       status: 'assigned', courier: 'myeongil', changed: false, coldbag: true, far: false,
       history: [{ s: 'received', at: a1.hm }, { s: 'accepted', at: a2.hm }, { s: 'picked', at: a3.hm }, { s: 'assigned', at: a4.hm }],
       photo: false, photoSrc: '', collected: false,
@@ -996,6 +1168,7 @@ a{color:inherit;text-decoration:none}
         makeItem('mart', 'apple', 1)
       ],
       initialTotal: 19800 + 8900 + 7500,
+      deliveryFee: 0, altMode: 'swap', weightKg: 2.8, eggPack: false, altApproval: null, cancel: null, fail: null,
       status: 'received', courier: null, changed: true, coldbag: false, far: false,
       history: [{ s: 'received', at: b1.hm }],
       photo: false, photoSrc: '', collected: false,
@@ -1006,6 +1179,9 @@ a{color:inherit;text-decoration:none}
 
   // ---------- status helpers ----------
   function custStatus(o) {
+    if (o.cancel) return { text: '취소됨', cls: 'danger' };
+    if (o.status === 'failed') return { text: '배달 실패 · ' + (o.fail ? o.fail.action : ''), cls: 'danger' };
+    if (o.status === 'assigned' && o.fail) return { text: '재배달 예정', cls: 'amber' };
     switch (o.status) {
       case 'received': return { text: '매장 확인 중', cls: 'line' };
       case 'accepted': return { text: '주문 접수 완료', cls: 'black' };
@@ -1016,6 +1192,9 @@ a{color:inherit;text-decoration:none}
     }
   }
   function storeStatus(o) {
+    if (o.cancel) return { text: '취소됨', cls: 'danger' };
+    if (o.status === 'failed') return { text: '배달 실패 · ' + (o.fail ? o.fail.action : ''), cls: 'danger' };
+    if (o.status === 'assigned' && o.fail) return { text: '재배달 대기', cls: 'amber' };
     switch (o.status) {
       case 'received': return { text: '접수 대기', cls: 'line' };
       case 'accepted': return { text: '접수 완료', cls: 'black' };
@@ -1026,6 +1205,7 @@ a{color:inherit;text-decoration:none}
     }
   }
   function trackHTML(o) {
+    if (o.cancel || o.status === 'failed') return '<div class="track" aria-hidden="true"><span class="seg on"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span><span class="seg"></span></div>';
     const idx = { received: 0, accepted: 1, picked: 2, assigned: 2, departed: 3, done: 4 }[o.status] || 0;
     let h = '<div class="track" aria-hidden="true">';
     for (let i = 0; i < 5; i++) h += '<span class="seg' + (i <= idx ? ' on' : '') + '"></span>';
@@ -1036,6 +1216,8 @@ a{color:inherit;text-decoration:none}
     if (!c) return '';
     if (c.type === 'soldout') return '→ 품절(제외)';
     if (c.type === 'swap') return '→ ' + c.name + ' 대체';
+    if (c.type === 'swap_pending') return '→ ' + c.name + ' 대체 승인 대기';
+    if (c.type === 'refund') return '→ 부분 환불(제외)';
     if (c.type === 'weight') { const b = itemById(it.kind, it.id); return '무게 ' + num(b.weight) + 'g→' + num(c.grams) + 'g'; }
     return '';
   }
@@ -1043,7 +1225,7 @@ a{color:inherit;text-decoration:none}
   // ---------- product cards ----------
   function ctrlHTML(kind, id, q, name) {
     if (q <= 0) {
-      return '<button type="button" class="padd" data-act="inc" data-kind="' + kind + '" data-id="' + id + '" aria-label="' + esc(name) + ' 담기">' + glyph('plus') + '</button>';
+      return '<button type="button" class="padd" data-act="inc" data-kind="' + kind + '" data-id="' + id + '" aria-label="' + esc(name) + ' 담기"><span class="plus" aria-hidden="true">+</span> 담기</button>';
     }
     return '<div class="stepper" role="group" aria-label="수량 조절">' +
       '<button type="button" class="step" data-act="dec" data-kind="' + kind + '" data-id="' + id + '" aria-label="수량 빼기">' + glyph('minus') + '</button>' +
@@ -1056,11 +1238,18 @@ a{color:inherit;text-decoration:none}
     const cls = it.badge === '마감 30%' ? 'close' : (it.badge === '오늘 전단' ? 'flyer' : 'special');
     return '<span class="pbadge ' + cls + '">' + esc(it.badgeShort) + '</span>';
   }
+  function cardMeta(it) {
+    const parts = [it.tax];
+    if (it.weight) parts.push('중량변동');
+    (it.caution || []).forEach((c) => parts.push(c));
+    if (it.heavyTag) parts.push(it.heavyTag);
+    return parts.join(' · ');
+  }
   function martCard(it) {
     const q = state.cart.mart[it.id] || 0;
     const pct = pctOf(it);
-    const meta = [it.tax, it.weight ? '중량변동' : ''].filter(Boolean).join(' · ');
-    return '<article class="pcard" data-item="mart:' + it.id + '">' +
+    const sp = shownSpec(it);
+    return '<article class="pcard" data-item="mart:' + it.id + '" tabindex="0" role="button" aria-label="' + esc(it.name) + ' 상세 보기">' +
       '<div class="ptile">' +
         '<img src="' + it.img + '" alt="' + esc(it.name) + '" width="400" height="400" loading="lazy" decoding="async">' +
         badgeHTML(it) +
@@ -1068,15 +1257,15 @@ a{color:inherit;text-decoration:none}
       '</div>' +
       '<div class="pinfo">' +
         '<div class="pbrand">' + esc(it.brand) + '</div>' +
-        '<h3 class="pname">' + esc(it.name) + ' <span class="pspec">' + esc(it.spec) + '</span></h3>' +
+        '<h3 class="pname">' + esc(it.name) + (sp ? ' <span class="pspec">' + esc(sp) + '</span>' : '') + '</h3>' +
         '<div class="pprice">' + (pct ? '<span class="pct">' + pct + '%</span>' : '') + '<strong>' + won(it.price) + '</strong>' + (it.was ? '<s>' + won(it.was) + '</s>' : '') + '</div>' +
-        '<div class="pmeta">' + esc(meta) + '</div>' +
+        '<div class="pmeta">' + esc(cardMeta(it)) + '</div>' +
       '</div>' +
     '</article>';
   }
   function gypCard(it) {
     const q = state.cart.gyp[it.id] || 0;
-    return '<article class="pcard" data-item="gyp:' + it.id + '" title="' + esc(it.desc) + '">' +
+    return '<article class="pcard" data-item="gyp:' + it.id + '" tabindex="0" role="button" aria-label="' + esc(it.name) + ' 상세 보기">' +
       '<div class="ptile">' +
         '<img src="' + it.img + '" alt="' + esc(it.name) + '" width="480" height="360" loading="lazy" decoding="async">' +
         '<div class="pctrl">' + ctrlHTML('gyp', it.id, q, it.name) + '</div>' +
@@ -1088,6 +1277,34 @@ a{color:inherit;text-decoration:none}
         '<div class="pmeta">과세 · 보냉포장</div>' +
       '</div>' +
     '</article>';
+  }
+
+  // ---------- search ----------
+  function matchQ(it, q) {
+    if (!q) return true;
+    const qq = q.trim().toLowerCase();
+    if (!qq) return true;
+    const hay = [it.name, it.spec, it.brand || '과일양품', it.kw || '', CAT_NAME[it.cat] || '', it.badge || '', it.tax || '', (it.caution || []).join(' '), it.heavyTag || '', it.origin || '', it.desc || '', it.weight ? '중량변동' : '중량고정'].join(' ').toLowerCase();
+    return qq.split(/\s+/).every((t) => hay.indexOf(t) >= 0);
+  }
+  function searchEmptyHTML(q) {
+    return '<div class="empty-box">' + glyph('search') + '<strong>검색 결과가 없어요</strong><p>“' + esc(q) + '”에 맞는 상품이 없어요.<br>다른 검색어로 찾아보세요.</p><button type="button" class="btn key" data-act="clear-search">검색 지우기</button></div>';
+  }
+  function syncSearchInputs(val, src) {
+    $$('.s-input').forEach((i) => { if (i !== src && i.value !== val) i.value = val; });
+    $$('.s-clear').forEach((b) => { b.hidden = !val; });
+  }
+  function onSearchInput(val, src) {
+    state.q = val;
+    syncSearchInputs(val, src);
+    if (state.tab === 'home') renderHomeGrid();
+    else if (state.tab === 'deals') renderDealsGrid();
+  }
+  function clearSearch() {
+    state.q = '';
+    syncSearchInputs('', null);
+    if (state.tab === 'home') renderHomeGrid();
+    else if (state.tab === 'deals') renderDealsGrid();
   }
 
   // ---------- render: customer shell ----------
@@ -1105,6 +1322,8 @@ a{color:inherit;text-decoration:none}
       if (b.dataset.tab === state.tab) b.setAttribute('aria-current', 'page');
       else b.removeAttribute('aria-current');
     });
+    const ct = $('#cattabs');
+    if (ct && (state.tab === 'cart' || state.tab === 'orders')) ct.scrollLeft = 0;
   }
 
   function renderCustomer() {
@@ -1114,6 +1333,7 @@ a{color:inherit;text-decoration:none}
     $('#tab-gyp').hidden = state.tab !== 'gyp';
     $('#tab-cart').hidden = state.tab !== 'cart';
     $('#tab-orders').hidden = state.tab !== 'orders';
+    syncSearchInputs(state.q, null);
 
     if (state.tab === 'home') renderHome();
     if (state.tab === 'deals') renderDeals();
@@ -1126,34 +1346,55 @@ a{color:inherit;text-decoration:none}
 
   function renderHome() {
     const br = BRANCHES[state.branch];
+    $('#hero-eyebrow').textContent = '세계로마트 ' + br.name + ' × 과일양품';
+    $('#hero-chip-branch').textContent = br.id === 'dasan' ? '다산점 2027년 5월 오픈 예정' : '과일양품 강동 본점 발송';
+    renderHomeGrid();
+  }
+  function renderHomeGrid() {
+    const br = BRANCHES[state.branch];
     const cat = state.cat;
-    $('#hero-wrap').hidden = cat !== 'all';
-    $('#home-gyp-sec').hidden = cat !== 'all';
-    const list = cat === 'all' ? MART_ITEMS : MART_ITEMS.filter((x) => x.cat === cat);
-    $('#home-sec-title').textContent = cat === 'all' ? '오늘의 장보기' : CAT_NAME[cat];
-    $('#home-sec-sub').textContent = br.name + ' · ' + list.length + '개';
-    $('#mart-grid').innerHTML = list.map(martCard).join('');
-    if (cat === 'all') $('#gyp-strip').innerHTML = GYP_ITEMS.slice(0, 4).map(gypCard).join('');
+    const q = state.q.trim();
+    const searching = !!q;
+    $('#hero-wrap').hidden = cat !== 'all' || searching;
+    $('#home-gyp-sec').hidden = cat !== 'all' || searching;
+    let list;
+    if (searching) list = MART_ITEMS.filter((x) => matchQ(x, q));
+    else list = cat === 'all' ? MART_ITEMS : MART_ITEMS.filter((x) => x.cat === cat);
+    $('#home-sec-title').textContent = searching ? '검색 결과' : (cat === 'all' ? '오늘의 장보기' : CAT_NAME[cat]);
+    $('#home-sec-sub').textContent = searching ? ('"' + q + '" · ' + list.length + '개') : (br.name + ' · ' + list.length + '개');
+    $('#mart-grid').innerHTML = list.length ? list.map(martCard).join('') : searchEmptyHTML(q);
+    if (!searching && cat === 'all') $('#gyp-strip').innerHTML = GYP_ITEMS.slice(0, 4).map(gypCard).join('');
+    const cb = $('.s-clear', $('#tab-home')); if (cb) cb.hidden = !q;
   }
 
+  function dealCount(f) {
+    return f === 'all' ? MART_ITEMS.filter((x) => !!x.badge).length : MART_ITEMS.filter((x) => x.badge === f).length;
+  }
   function renderDeals() {
     const br = BRANCHES[state.branch];
     $('#deals-branch').textContent = br.name;
+    renderDealsGrid();
+  }
+  function renderDealsGrid() {
+    const q = state.q.trim();
     $('#deal-chips').innerHTML = DEAL_FILTERS.map((f) =>
-      '<button type="button" class="chip" data-act="set-deal" data-deal="' + esc(f[0]) + '" aria-pressed="' + (state.dealFilter === f[0]) + '">' + esc(f[1]) + '</button>').join('');
-    const list = MART_ITEMS.filter((x) => x.badge && (state.dealFilter === 'all' || x.badge === state.dealFilter));
-    $('#deal-grid').innerHTML = list.map(martCard).join('');
+      '<button type="button" class="chip" data-act="set-deal" data-deal="' + esc(f[0]) + '" aria-pressed="' + (state.dealFilter === f[0]) + '">' + esc(f[1]) + '<span class="cnt">' + dealCount(f[0]) + '</span></button>').join('');
+    let list = MART_ITEMS.filter((x) => x.badge && (state.dealFilter === 'all' || x.badge === state.dealFilter));
+    if (q) list = list.filter((x) => matchQ(x, q));
+    $('#deal-grid').innerHTML = list.length ? list.map(martCard).join('') : searchEmptyHTML(q || state.dealFilter);
+    const cb = $('.s-clear', $('#tab-deals')); if (cb) cb.hidden = !q;
   }
 
   function renderGyp() {
-    const br = BRANCHES[state.branch];
     $('#gyp-src').textContent = state.branch === 'dasan' ? GYP_INFO.dasan : GYP_INFO.jamsil;
+    $('#gyp-zone').innerHTML = state.branch === 'dasan' ? '' :
+      '<div class="notice amber" style="margin-top:10px">' + glyph('alert-circle') + '<span><strong>강동 본점 권역 확인 필요 (시연 주문 가능)</strong><br>잠실·미사점에서 담은 과일양품은 강동 본점(명일동) 발송이에요. 실서비스에서는 배달 권역이 제한될 예정이에요.</span></div>';
     $('#gyp-grid').innerHTML = GYP_ITEMS.map(gypCard).join('');
   }
 
   function renderFloatbar() {
     const s = cartSummary();
-    const show = state.view === 'customer' && (state.tab === 'home' || state.tab === 'deals' || state.tab === 'gyp') && s.count > 0 && !state.sheetOpen && !state.branchSheetOpen;
+    const show = state.view === 'customer' && (state.tab === 'home' || state.tab === 'deals' || state.tab === 'gyp') && s.count > 0 && !state.sheetOpen && !state.branchSheetOpen && !state.detail;
     const bar = $('#floatbar');
     bar.hidden = !show;
     if (show) {
@@ -1173,24 +1414,45 @@ a{color:inherit;text-decoration:none}
     if (!rows.length) return '';
     return '<div class="cart-group">' +
       '<div class="cg-head"><span class="dot ' + kind + '"></span><strong>' + esc(name) + '</strong><span class="cg-sub">' + esc(sub) + '</span></div>' +
-      rows.map((r) => '<div class="cline">' +
+      rows.map((r) => {
+        const sp = kind === 'mart' ? shownSpec(r.it) : '';
+        return '<div class="cline">' +
         '<img class="cthumb" src="' + r.it.img + '" alt="' + esc(r.it.name) + '" width="76" height="76" loading="lazy">' +
         '<div class="cinfo"><div class="pbrand' + (kind === 'gyp' ? ' gyp' : '') + '">' + esc(kind === 'mart' ? r.it.brand : '과일양품') + '</div>' +
-        '<div class="cname">' + esc(r.it.name) + (r.it.spec ? ' <span class="pspec">' + esc(r.it.spec) + '</span>' : '') + '</div>' +
-        '<div class="cmeta">' + esc(kind === 'mart' ? r.it.tax + (r.it.weight ? ' · 중량변동' : '') : '과세 · 보냉포장') + '</div>' +
+        '<div class="cname">' + esc(r.it.name) + (sp ? ' <span class="pspec">' + esc(sp) + '</span>' : '') + '</div>' +
+        '<div class="cmeta">' + esc(kind === 'mart' ? cardMeta(r.it) : '과세 · 보냉포장') + '</div>' +
         '<div class="cprice">' + won(r.amount) + '</div></div>' +
         '<div class="cctrl"><div class="stepper" role="group" aria-label="수량 조절">' +
           '<button type="button" class="step" data-act="dec" data-kind="' + kind + '" data-id="' + r.it.id + '" aria-label="수량 빼기">' + glyph('minus') + '</button>' +
           '<span class="qty">' + r.q + '</span>' +
           '<button type="button" class="step" data-act="inc" data-kind="' + kind + '" data-id="' + r.it.id + '" aria-label="수량 더하기">' + glyph('plus') + '</button>' +
         '</div></div>' +
-      '</div>').join('') +
+      '</div>'; }).join('') +
       '<div class="cg-sub-row"><span>소계</span><strong>' + won(subtotal) + '</strong></div>' +
     '</div>';
   }
   function combineCard() {
     return '<div class="combine">' + glyph('snow') +
-      '<div><strong>보냉백 분리 포장 · 함께 도착</strong><span>같은 건물 1층 마트 · 2층 과일양품에서 함께 출고하고, 빙수는 보냉백에 따로 포장해요.</span></div></div>';
+      '<div><strong>보냉백 분리 포장 · 함께 도착</strong><span>같은 건물 1층 마트 · 2층 과일양품에서 함께 출고해요. 상품은 따로 포장해 함께 배달해요 (보냉백 분리).</span></div></div>';
+  }
+  function gypZoneNotice() {
+    return '<div class="notice amber">' + glyph('alert-circle') + '<span><strong>강동 본점 권역 확인 필요 (시연 주문 가능)</strong><br>잠실·미사점에서 담은 과일양품은 강동 본점(명일동) 발송이에요. 실서비스에서는 배달 권역이 제한될 예정이에요.</span></div>';
+  }
+  function deliveryRowsHTML(s) {
+    const feeTxt = s.fee === 0 ? '무료' : won(s.fee);
+    const feeHint = s.fee === 0 ? '마트 금액 ' + won(s.mart) + ' · 30,000원 이상 무료 적용' : (s.hasMart ? '마트 금액 기준 · 30,000원 이상 무료' : '과일양품만 주문 · 마트 금액 30,000원 이상이면 무료');
+    return '<div class="cs-row"><span>배달비 <span class="cs-hint">' + esc(feeHint) + '</span></span><strong>' + feeTxt + '</strong></div>';
+  }
+  function cartNotesHTML(s) {
+    let h = '';
+    h += '<div class="notice">' + glyph('info') + '<span>상품은 따로 포장해 함께 배달해요 (보냉백 분리)</span></div>';
+    h += '<div class="notice amber">' + glyph('receipt') + '<span><strong>최소주문 ' + won(DELIVERY.minOrder) + ' (세계로마트 기준) · 배달비 ' + won(DELIVERY.fee) + ' (마트 금액 ' + won(DELIVERY.freeFrom) + ' 이상 무료)</strong><br>시연 예시 기준이에요. 배달비는 세계로마트 마트 금액 기준으로 계산하고 과일양품 금액은 합산하지 않아요.</span></div>';
+    if (s.shortfall > 0) h += '<div class="notice amber" id="minorder-short">' + glyph('alert-circle') + '<span><strong>최소주문까지 ' + won(s.shortfall) + ' 남았어요</strong> · 시연용이라 주문은 진행돼요.</span></div>';
+    return h;
+  }
+  function weightBadgeHTML(s) {
+    if (!s.weightKg) return '';
+    return '<div class="cart-weight"><span class="tag line sm">총 추정 무게 ' + fmtKg(s.weightKg) + '</span>' + (s.heavy ? '<span class="tag black sm">' + glyph('alert-circle') + '중량물 주문 · 적재 주의</span>' : '') + '</div>';
   }
   function renderCartTab() {
     const el = $('#cart-body');
@@ -1206,14 +1468,19 @@ a{color:inherit;text-decoration:none}
     h += cartGroupHTML('mart', '세계로마트 ' + br.name, s.rows.mart, s.mart, '별도 사업자');
     h += cartGroupHTML('gyp', '과일양품', s.rows.gyp, s.gyp, '별도 사업자');
     if (s.combine) h += combineCard();
-    else if (s.hasMart && s.hasGyp) h += '<div class="notice">' + glyph('info') + '<span>세계로마트 ' + esc(br.name) + '과 과일양품은 사업자가 달라 <strong>결제·정산이 각각 분리</strong>돼요. ' + (br.zone === 'check' ? '잠실·미사점은 과일양품 배달 권역을 확인 중이에요(시연 주문은 가능).' : '') + '</span></div>';
-    else if (s.hasGyp && br.zone !== 'combine') h += '<div class="notice">' + glyph('info') + '<span>잠실·미사점은 과일양품 배달 권역을 확인 중이에요. 시연 주문은 가능하고 실서비스에서는 권역별로 제한될 예정이에요.</span></div>';
+    else if (s.hasMart && s.hasGyp) h += '<div class="notice">' + glyph('info') + '<span>세계로마트 ' + esc(br.name) + '과 과일양품은 사업자가 달라 <strong>결제·정산이 각각 분리</strong>돼요.' + (br.zone === 'check' ? ' 잠실·미사점은 과일양품이 강동 본점 발송이에요.' : '') + '</span></div>';
+    if (s.hasGyp && br.zone !== 'combine') h += gypZoneNotice();
+    h += cartNotesHTML(s);
     h += '<div class="cart-sum">' +
       '<div class="cs-row"><span>세계로마트 ' + esc(br.name) + '</span><strong>' + won(s.mart) + '</strong></div>' +
       '<div class="cs-row"><span>과일양품</span><strong>' + won(s.gyp) + '</strong></div>' +
-      '<div class="cs-row total"><span>총 주문 금액</span><strong>' + won(s.total) + '</strong></div>' +
+      deliveryRowsHTML(s) +
+      '<div class="cs-row"><span>최소주문 <span class="cs-hint">세계로마트 기준</span></span><strong>' + won(DELIVERY.minOrder) + ' 이상' + (s.hasMart ? (s.shortfall > 0 ? ' · ' + won(s.shortfall) + ' 부족' : ' · 충족') : '') + '</strong></div>' +
+      '<div class="cs-row total"><span>총 주문 금액</span><strong>' + won(s.payable) + '</strong></div>' +
     '</div>' +
-    '<button type="button" class="btn key big cart-cta" data-act="open-sheet">주문·결제하기 · ' + won(s.total) + '</button>';
+    weightBadgeHTML(s) +
+    '<button type="button" class="btn key big cart-cta" data-act="open-sheet">주문·결제하기 · ' + won(s.payable) + '</button>' +
+    '<div class="cart-note">시연 예시 기준 · 실제 주문·결제는 진행되지 않아요.</div>';
     el.innerHTML = h;
   }
 
@@ -1228,26 +1495,45 @@ a{color:inherit;text-decoration:none}
     const payNote = o.payment.method === 'meet'
       ? payLabelFull(o.payment) + ' · 배달사원 수금'
       : payLabelFull(o.payment) + ' · 테스트 승인 ' + (appr && appr.approval ? esc(appr.approval) : '');
+    const refundTag = o.cancel ? '<span class="tag sm ' + (o.cancel.refund === '환불 대기' ? 'coral' : 'line') + '">' + esc(o.cancel.refund) + '</span>' : '';
     return '<div class="obrand">' +
-      '<div class="ob-head"><span class="dot ' + kind + '"></span><strong>' + esc(bname) + '</strong><span class="tag sm ' + st.cls + '">' + st.text + '</span><span class="ob-amt">' + won(t[kind]) + '</span></div>' +
-      '<div class="ob-sub">주문서 ' + esc(appr ? appr.no : o.code) + ' · ' + payNote + '</div>' +
+      '<div class="ob-head"><span class="dot ' + kind + '"></span><strong>' + esc(bname) + '</strong><span class="tag sm ' + st.cls + '">' + st.text + '</span>' + refundTag + '<span class="ob-amt">' + won(t[kind]) + '</span></div>' +
+      '<div class="ob-sub">주문서 ' + esc(appr ? appr.no : o.code) + ' · ' + payNote + (o.cancel ? ' · 주문 취소됨' : '') + '</div>' +
       '<ul class="ob-lines">' + items.map((it) => '<li><span>' + esc(it.name) + ' ×' + it.qty + (it.change ? ' <em>(' + esc(changeShort(it)) + ')</em>' : '') + '</span><span>' + won(lineAmount(it)) + '</span></li>').join('') + '</ul>' +
     '</div>';
   }
   function myOrderCard(o) {
     const br = BRANCHES[o.branch];
     const t = totals(o);
+    const fee = feeOf(o);
     const st = custStatus(o);
-    let h = '<article class="card ocard" data-order="' + o.id + '">';
-    h += '<div class="oc-head"><div class="oc-title"><strong>주문 #' + esc(o.code) + '</strong><span class="tag ' + st.cls + '">' + st.text + '</span></div>' +
+    let h = '<article class="card ocard" data-order="' + o.id + '" data-code="' + esc(o.code) + '">';
+    h += '<div class="oc-head"><div class="oc-title"><strong>주문 #' + esc(o.code) + '</strong><span class="tag ' + st.cls + '">' + st.text + '</span>' +
+      '<span class="tag line">' + (o.altMode === 'refund' ? '품절 시 부분 환불 요청' : '품절 시 대체 상품 허용') + '</span></div>' +
       '<span class="oc-sub">' + esc(br.name) + ' · 오늘 ' + SLOTS[o.slot] + '</span></div>';
     h += trackHTML(o);
+    if (o.cancel) h += '<div class="notice danger">' + glyph('alert-circle') + '<span><strong>주문이 취소됐어요</strong> · 사유: ' + esc(o.cancel.reason) + ' · 세계로마트 ' + esc(o.cancel.refund) + ' · 과일양품 ' + esc(o.cancel.refund) + '</span></div>';
+    if (o.fail) h += '<div class="notice ' + (o.status === 'failed' ? 'danger' : 'amber') + '">' + glyph('alert-circle') + '<span><strong>배달 실패</strong> · 사유: ' + esc(o.fail.reason) + ' · 후속 조치: ' + (o.fail.action === '재배달' ? '재배달 예정' : esc(o.fail.action)) + '</span></div>';
+    if (o.altApproval && o.altApproval.state === 'pending') {
+      const pend = o.items.filter((x) => x.change && x.change.type === 'swap_pending');
+      const first = pend[0];
+      h += '<div class="notice amber" id="alt-req-box">' + glyph('alert-circle') + '<span style="flex:1"><strong>품절 대체 승인 요청</strong><br>' +
+        pend.map((x) => esc((x.change.from || x.name)) + ' → <strong>' + esc(x.change.name) + '</strong> (' + signedWon(x.change.delta) + ')').join('<br>') +
+        (first ? '' : '') + '<br>대체 상품으로 바꿀까요? 승인 전에는 배달사원 배정이 멈춰요.</span></div>' +
+        '<div class="oc-ex"><button type="button" class="btn key sm" data-act="alt-approve" data-order="' + o.id + '">승인</button>' +
+        '<button type="button" class="btn line sm" data-act="alt-refund" data-order="' + o.id + '">부분환불 선택</button></div>';
+    } else if (o.altApproval && o.altApproval.state === 'approved') {
+      h += '<div class="notice green">' + glyph('check-circle') + '<span><strong>대체상품 승인 완료</strong> · 대체 상품으로 변경돼요.</span></div>';
+    } else if (o.altApproval && o.altApproval.state === 'refund') {
+      h += '<div class="notice">' + glyph('info') + '<span><strong>부분 환불 선택 완료</strong> · 품절 품목을 제외하고 부분 환불로 처리해요.</span></div>';
+    }
     const chgs = o.items.filter((x) => x.change);
     if (chgs.length) h += '<div class="notice amber">' + glyph('alert-circle') + '<span>매장에서 변경된 항목이 있어요: ' + chgs.map((x) => esc(x.name) + ' ' + esc(changeShort(x))).join(' / ') + '</span></div>';
     h += '<div class="my-brands">' + brandOrderCard(o, 'mart', t) + brandOrderCard(o, 'gyp', t) + '</div>';
     if (combineOK(o)) h += '<div class="tagline"><span class="tag green">' + glyph('snow') + '보냉백 분리 포장 · 함께 도착</span>' + (o.courier ? '<span class="tag line">배달사원 ' + esc(COURIERS[o.courier].name) + '</span>' : '') + '</div>';
     else if (o.courier) h += '<div class="tagline"><span class="tag line">배달사원 ' + esc(COURIERS[o.courier].name) + '</span></div>';
     h += '<div class="oc-foot">' + glyph('map-pin') + '<span>' + esc(o.customer.addr) + ' · 공동현관 ' + esc(o.customer.gate || '—') + '</span></div>';
+    h += '<div class="oc-fees"><span>배달비 <strong>' + (fee === 0 ? '무료' : won(fee)) + '</strong> (마트 금액 기준)</span><span>총 결제 <strong>' + won(t.total + fee) + '</strong></span></div>';
     if (o.status === 'done') h += '<div class="oc-sub">' + (o.payment.method === 'meet' ? '현장 결제 수금 완료' : '선결제 완료 · 문 앞 비대면 배달') + (o.photo ? ' · 배달 사진 첨부' : '') + '</div>';
     h += '</article>';
     return h;
@@ -1268,17 +1554,113 @@ a{color:inherit;text-decoration:none}
     let h = '<div class="branch-list">';
     Object.values(BRANCHES).forEach((b) => {
       const on = b.id === state.branch;
+      const stored = !on ? cartCountOf(b.id) : 0;
       h += '<button type="button" class="branch-opt" data-act="set-branch" data-branch="' + b.id + '" aria-pressed="' + on + '">' +
         '<span class="bo-top"><strong>' + esc(b.name) + '</strong><span class="tiny faint">' + esc(b.full) + '</span>' + (on ? glyph('check') : '') + '</span>' +
         '<span class="bo-meta">' + esc(b.addr) + (b.tel ? ' · ' + esc(b.tel) : '') + '</span>' +
         '<span class="bo-meta">영업시간 ' + esc(b.hours) + ' (시연용) · 배달 14:00–20:00 (1~3회차) · 매장 배달사원 직접 배송</span>' +
-        '<span class="bo-tags">' + (b.zone === 'combine' ? '<span class="tag green sm">' + glyph('snow') + '합배송 가능 · 보냉백 분리 포장</span>' : '<span class="tag amber sm">' + glyph('alert-circle') + '권역 확인 필요</span>') + '</span>' +
+        '<span class="bo-tags">' + (b.zone === 'combine' ? '<span class="tag green sm">' + glyph('snow') + '합배송 가능 · 보냉백 분리 포장</span>' : '<span class="tag amber sm">' + glyph('alert-circle') + '권역 확인 필요</span>') +
+        (stored > 0 ? '<span class="tag line sm">장바구니 ' + stored + '개 보관 중</span>' : '') + '</span>' +
         '<span class="bo-meta">' + esc(b.zoneNote) + '</span>' +
       '</button>';
     });
     h += '</div>' +
-      '<div class="notice">' + glyph('info') + '<span>지점마다 <strong>사업자가 달라 결제·정산이 분리</strong>돼요. 지점을 바꾸면 그 지점의 장바구니로 전환됩니다. · 영업시간은 시연용 예시예요.</span></div>';
+      '<div class="notice">' + glyph('info') + '<span>지점마다 <strong>사업자가 달라 결제·정산이 분리</strong>돼요. 지점을 바꿔도 이전 지점에 담은 상품은 <strong>삭제되지 않고 보관</strong>돼요. · 영업시간은 시연용 예시예요.</span></div>';
     body.innerHTML = h;
+  }
+
+  // ---------- render: detail sheet ----------
+  function openDetail(kind, id) {
+    if (!itemById(kind, id)) return;
+    state.detail = { kind: kind, id: id };
+    state.branchSheetOpen = false;
+    renderAll();
+    const sh = $('#detail-overlay .sheet'); if (sh) sh.focus();
+  }
+  function detailHTML(kind, it) {
+    const pct = pctOf(it);
+    const sp = shownSpec(it);
+    let h = '';
+    h += '<div class="d-top">' +
+      '<div class="d-imgwrap"><img class="d-img" src="' + it.img + '" alt="' + esc(it.name) + '" width="400" height="400">' + badgeHTML(it) + '</div>' +
+      '<div class="d-head">' +
+        '<div class="pbrand' + (kind === 'gyp' ? ' gyp' : '') + '">' + esc(kind === 'gyp' ? '과일양품' : it.brand) + '</div>' +
+        '<h3 class="d-name" id="detail-name">' + esc(it.name) + (sp ? ' <span class="pspec">' + esc(sp) + '</span>' : '') + '</h3>' +
+        '<div class="pprice d-price">' + (pct ? '<span class="pct">' + pct + '%</span>' : '') + '<strong>' + won(it.price) + '</strong>' + (it.was ? '<s>' + won(it.was) + '</s>' : '') + '</div>' +
+        (it.was ? '<div class="d-disc">정가 ' + won(it.was) + ' · 할인가 ' + won(it.price) + ' · 할인율 ' + pct + '% (' + won(it.was - it.price) + ' 할인)</div>' : '<div class="d-disc">정가 ' + won(it.price) + ' · 할인 없음</div>') +
+      '</div>' +
+    '</div>';
+
+    const tags = [];
+    tags.push('<span class="tag sm ' + (it.tax === '면세' ? 'green' : '') + '">' + esc(it.tax) + '</span>');
+    if (kind === 'mart') tags.push('<span class="tag sm">' + (it.weight ? '중량변동 ±10%' : '중량 고정') + '</span>');
+    (it.caution || []).forEach((c) => tags.push('<span class="tag amber sm">' + glyph('alert-circle') + esc(c) + '</span>'));
+    if (it.heavyTag) tags.push('<span class="tag black sm">' + esc(it.heavyTag) + '</span>');
+    if (kind === 'gyp') tags.push('<span class="tag green sm">' + glyph('snow') + '보냉백 분리 포장</span>');
+    h += '<div class="tagline">' + tags.join('') + '</div>';
+
+    const rows = [];
+    if (kind === 'mart') {
+      rows.push('<div class="d-row"><span>원산지</span><strong>' + esc(it.origin || '국내산') + ' <small>(시연 예시)</small></strong></div>');
+      rows.push('<div class="d-row"><span>카테고리</span><strong>' + esc(CAT_NAME[it.cat] || '') + '</strong></div>');
+      rows.push('<div class="d-row"><span>과세 구분</span><strong>' + esc(it.tax) + '</strong></div>');
+      rows.push('<div class="d-row"><span>추정 무게</span><strong>' + fmtKg(weightKgOf('mart', it)) + (it.weight ? ' · ±10% 이내 조정' : ' · 규격 고정') + '</strong></div>');
+    } else {
+      rows.push('<div class="d-row"><span>판매처</span><strong>과일양품 ' + (state.branch === 'dasan' ? '다산점(2층)' : '강동 본점') + '</strong></div>');
+      rows.push('<div class="d-row"><span>과세 구분</span><strong>' + esc(it.tax) + '</strong></div>');
+      rows.push('<div class="d-row"><span>보관</span><strong>냉동 · 보냉백 분리 포장</strong></div>');
+    }
+    h += '<div class="d-rows">' + rows.join('') + '</div>';
+
+    if (kind === 'mart') {
+      if (it.weight) {
+        h += '<div class="notice amber">' + glyph('alert-circle') + '<span><strong>중량변동 안내</strong><br>실제 무게는 달라질 수 있어요 · ±10% 이내 조정, 시연 기준 차액 환불/추가 안내</span></div>';
+      } else {
+        h += '<div class="notice">' + glyph('info') + '<span><strong>중량 고정 상품</strong> · 표시된 규격 그대로 준비돼요.</span></div>';
+      }
+      (it.caution || []).forEach((c) => {
+        h += '<div class="notice amber">' + glyph('alert-circle') + '<span><strong>' + esc(c) + '</strong> · 계란은 파손에 약해요. 매장에서 <strong>계란 별도 상단 분리 포장</strong>으로 준비해요.</span></div>';
+      });
+      if (it.heavyTag || weightKgOf('mart', it) >= HEAVY_KG) {
+        h += '<div class="notice">' + glyph('info') + '<span><strong>' + esc(it.heavyTag || '중량물') + '</strong> · 10kg 이상 중량물이라 장바구니 합산 시 <strong>중량물 주문 · 적재 주의</strong>로 표시돼요.</span></div>';
+      }
+      if (it.alt) {
+        h += '<div class="notice green">' + glyph('rotate-ccw') + '<span><strong>대체 가능 상품</strong><br>품절 시 <strong>' + esc(it.alt.name) + '</strong> (' + signedWon(it.alt.price - it.price) + ')로 대체할 수 있어요. 결제 시 고른 <strong>대체 상품 허용 / 부분 환불 요청</strong>에 따라 처리돼요.</span></div>';
+      } else {
+        h += '<div class="notice">' + glyph('info') + '<span><strong>대체 가능 상품</strong><br>대체 가능한 상품이 없어요 · 품절 시 부분 환불로 안내돼요.</span></div>';
+      }
+    } else {
+      h += '<div class="notice">' + glyph('info') + '<span>' + esc(it.desc) + '</span></div>';
+      if (state.branch !== 'dasan') h += gypZoneNotice();
+    }
+    return h;
+  }
+  function detailFootHTML(kind, it) {
+    const q = state.cart[kind][it.id] || 0;
+    return '<div class="d-foot-row">' +
+      '<div class="stepper" role="group" aria-label="수량 조절">' +
+        '<button type="button" class="step" data-act="dec" data-kind="' + kind + '" data-id="' + it.id + '" aria-label="수량 빼기"' + (q <= 0 ? ' disabled' : '') + '>' + glyph('minus') + '</button>' +
+        '<span class="qty" aria-live="polite">' + q + '</span>' +
+        '<button type="button" class="step" data-act="inc" data-kind="' + kind + '" data-id="' + it.id + '" aria-label="수량 더하기">' + glyph('plus') + '</button>' +
+      '</div>' +
+      '<button type="button" class="btn accent big d-add" data-act="inc" data-kind="' + kind + '" data-id="' + it.id + '"><span aria-hidden="true">+</span> 담기 · ' + won(it.price) + '</button>' +
+    '</div><div class="fn">시연용 화면입니다 · 실제 결제·배송은 진행되지 않습니다.</div>';
+  }
+  function renderDetail() {
+    const ov = $('#detail-overlay');
+    if (!state.detail) {
+      ov.hidden = true;
+      document.body.classList.toggle('sheet-open', state.sheetOpen || state.branchSheetOpen);
+      return;
+    }
+    const it = itemById(state.detail.kind, state.detail.id);
+    if (!it) { state.detail = null; ov.hidden = true; return; }
+    ov.hidden = false;
+    document.body.classList.add('sheet-open');
+    const kind = state.detail.kind;
+    $('#detail-title').textContent = (kind === 'mart' ? it.brand : '과일양품') + ' · 상품 정보';
+    $('#detail-body').innerHTML = detailHTML(kind, it);
+    $('#detail-foot').innerHTML = detailFootHTML(kind, it);
   }
 
   // ---------- render: checkout sheet ----------
@@ -1286,14 +1668,16 @@ a{color:inherit;text-decoration:none}
     if (!rows.length) return '';
     return '<div class="sg">' +
       '<div class="sg-head"><span class="sg-title"><span class="dot ' + kind + '"></span><strong>' + esc(name) + '</strong></span><span class="sg-sub">' + esc(sub) + '</span></div>' +
-      '<ul class="sg-lines">' + rows.map((r) => '<li>' +
-        '<span class="sg-nm">' + esc(r.it.name) + (r.it.spec ? ' <small>' + esc(r.it.spec) + '</small>' : '') + '</span>' +
+      '<ul class="sg-lines">' + rows.map((r) => {
+        const sp = kind === 'mart' ? shownSpec(r.it) : '';
+        return '<li>' +
+        '<span class="sg-nm">' + esc(r.it.name) + (sp ? ' <small>' + esc(sp) + '</small>' : '') + '</span>' +
         '<span class="sg-right"><span class="stepper" role="group" aria-label="수량 조절">' +
           '<button type="button" class="step" data-act="dec" data-kind="' + kind + '" data-id="' + r.it.id + '" aria-label="수량 빼기">' + glyph('minus') + '</button>' +
           '<span class="qty">' + r.q + '</span>' +
           '<button type="button" class="step" data-act="inc" data-kind="' + kind + '" data-id="' + r.it.id + '" aria-label="수량 더하기">' + glyph('plus') + '</button>' +
         '</span><span class="sg-amt">' + won(r.amount) + '</span></span>' +
-        '</li>').join('') + '</ul>' +
+        '</li>'; }).join('') + '</ul>' +
       '<div class="sg-total"><span>소계</span><strong>' + won(subtotal) + '</strong></div>' +
     '</div>';
   }
@@ -1309,6 +1693,7 @@ a{color:inherit;text-decoration:none}
     } else if (s.hasMart && s.hasGyp) {
       h += '<div class="notice">' + glyph('info') + '<span>세계로마트 ' + esc(br.name) + '과 과일양품은 사업자가 달라 <strong>결제 승인·정산이 각각 분리</strong>돼요.' + (br.zone === 'check' ? ' 권역 확인 전이라 실서비스 시 권역별 배달 제한 예정이에요.' : '') + '</span></div>';
     }
+    if (s.hasGyp && br.zone !== 'combine') h += gypZoneNotice();
 
     const blocked = sh.far && s.hasGyp;
     if (blocked) {
@@ -1317,11 +1702,11 @@ a{color:inherit;text-decoration:none}
       h += '<div class="notice amber" id="far-note">' + glyph('alert-circle') + '<span><strong>권역 테스트: 3km·25분 초과 주소</strong> — 빙수가 없어 시연 주문은 진행할 수 있어요. (빙수를 담으면 결제가 차단됩니다.)</span></div>';
     }
 
-    // 결제 분리 요약 (면세/과세 포함)
+    // 결제 분리 요약 (면세/과세 · 최소주문 · 배달비 포함)
     const martTax = taxOfRows(s.rows.mart);
     const gypTax = taxOfRows(s.rows.gyp);
     h += '<div class="pay-sum">' +
-      '<div class="ps-title">결제 분리 요약 <small>사업자별 별도 승인</small></div>';
+      '<div class="ps-title">결제 분리 요약 <small>사업자별 별도 승인 · 시연 예시 기준</small></div>';
     if (s.hasMart) {
       h += '<div class="ps-row"><span>세계로마트 결제액</span><strong>' + won(s.mart) + '</strong></div>' +
         '<div class="ps-tax">' + esc(taxLine(martTax)) + '</div>';
@@ -1330,7 +1715,23 @@ a{color:inherit;text-decoration:none}
       h += '<div class="ps-row"><span>과일양품 결제액</span><strong>' + won(s.gyp) + '</strong></div>' +
         '<div class="ps-tax">' + esc(taxLine(gypTax)) + '</div>';
     }
-    h += '<div class="ps-row total"><span>총 결제액</span><strong>' + won(s.total) + '</strong></div></div>';
+    h += '<div class="ps-row"><span>배달비</span><strong>' + (s.fee === 0 ? '무료' : won(s.fee)) + '</strong></div>' +
+      '<div class="ps-tax">마트 금액 기준 · 30,000원 이상 무료 · 과일양품 금액 미합산</div>' +
+      '<div class="ps-row"><span>최소주문 15,000원 (세계로마트 기준)</span><strong>' + (s.hasMart ? (s.shortfall > 0 ? won(s.shortfall) + ' 부족' : '충족') : '마트 상품 없음') + '</strong></div>' +
+      '<div class="ps-tax" id="minorder-note">' + (s.shortfall > 0 ? '최소주문까지 ' + won(s.shortfall) + ' 남았어요 · 시연용이라 주문은 진행돼요' : '최소주문 · 배달비는 시연 예시 기준이에요') + '</div>' +
+      '<div class="ps-row total"><span>총 결제액</span><strong>' + won(s.payable) + '</strong></div></div>';
+
+    h += '<div class="notice">' + glyph('info') + '<span>상품은 따로 포장해 함께 배달해요 (보냉백 분리)</span></div>';
+
+    // 품절 시 처리 방법 (라디오 2개)
+    h += '<div class="field"><h3 class="fh">품절 시 처리 방법 <small>선택한 값이 주문과 매장 화면에 그대로 표시돼요</small></h3>' +
+      '<div class="pay-list" role="radiogroup" aria-label="품절 시 처리 방법">' +
+      ALT_MODES.map((m) => {
+        const on = sh.altMode === m[0];
+        return '<div class="pay-opt' + (on ? ' on' : '') + '"><button type="button" class="po-main" role="radio" aria-checked="' + on + '" data-act="set-altmode" data-mode="' + m[0] + '">' +
+          '<span class="po-dot" aria-hidden="true"></span>' +
+          '<span class="po-txt"><span class="po-top"><strong>' + esc(m[1]) + '</strong><span class="tag line sm">' + esc(m[2]) + '</span></span><span class="po-desc">' + esc(m[3]) + '</span></span>' +
+        '</button></div>'; }).join('') + '</div></div>';
 
     h += '<div class="field"><h3 class="fh">배달 시간대</h3><div class="chips" role="group" aria-label="배달 시간대">' +
       SLOTS.map((t, i) => '<button type="button" class="chip" data-act="set-slot" data-slot="' + i + '" aria-pressed="' + (sh.slot === i) + '">' + esc(t) + '</button>').join('') +
@@ -1368,14 +1769,13 @@ a{color:inherit;text-decoration:none}
       '</div>' : '') +
     '</div>';
 
-    h += '<div class="notice">' + glyph('info') + '<span>결제는 <strong>사업자별로 나뉘어 승인</strong>되고, 시연용 결제라 실제 청구는 없어요. 모든 금액은 시연용 예시가예요.</span></div>';
+    h += '<div class="notice">' + glyph('info') + '<span>결제는 <strong>사업자별로 나뉘어 승인</strong>되고, 시연용 결제라 실제 청구는 없어요. 모든 금액·최소주문·배달비는 시연 예시 기준이에요.</span></div>';
     return h;
   }
   function renderSheet() {
     const overlay = $('#sheet-overlay');
     if (!state.sheetOpen) {
       overlay.hidden = true;
-      document.body.classList.remove('sheet-open');
       return;
     }
     document.body.classList.add('sheet-open');
@@ -1389,18 +1789,25 @@ a{color:inherit;text-decoration:none}
     if (!s.count) { foot.innerHTML = ''; return; }
     const blocked = state.sheet.far && s.hasGyp;
     foot.innerHTML = '<button type="button" class="btn key big" id="place-btn" data-act="place-order"' + (blocked ? ' disabled' : '') + '>' +
-      (blocked ? '권역 밖 · 빙수 주문 불가' : '주문하기 · ' + won(s.total)) + '</button>' +
+      (blocked ? '권역 밖 · 빙수 주문 불가' : '주문하기 · ' + won(s.payable)) + '</button>' +
+      (s.shortfall > 0 && !blocked ? '<div class="fn">최소주문까지 ' + won(s.shortfall) + ' 남았어요 · 시연용이라 주문은 진행돼요</div>' : '') +
       '<div class="fn">시연용 화면입니다 · 실제 결제·배송은 진행되지 않습니다.</div>';
   }
 
   // ---------- render: staff (store + courier) ----------
   function renderHeaderCounts() {
-    const pending = state.orders.filter((o) => o.status === 'received').length;
+    const pending = state.orders.filter((o) => o.status === 'received' && !o.cancel).length;
     $('#rc-store').textContent = pending ? pending : '';
     const active = state.orders.filter((o) => o.courier === state.courier && (o.status === 'assigned' || o.status === 'departed')).length;
     $('#rc-courier').textContent = active ? active : '';
     $$('.seg button').forEach((b) => b.setAttribute('aria-selected', b.dataset.staff === state.staff));
     $('#staff-title').textContent = state.staff === 'store' ? '매장 접수' : '배달사원';
+    const snd = $('#sound-toggle');
+    if (snd) {
+      snd.textContent = state.soundOn ? '알림음 ON' : '알림음 OFF';
+      snd.setAttribute('aria-pressed', String(!!state.soundOn));
+      snd.classList.toggle('key', !!state.soundOn);
+    }
   }
   function renderStaff() {
     renderHeaderCounts();
@@ -1410,23 +1817,25 @@ a{color:inherit;text-decoration:none}
     else renderCourier();
   }
 
-  function renderSettle() {
-    const ids = state.storeBranch === 'all' ? ['jamsil', 'misa', 'dasan'] : [state.storeBranch];
+  function settleRows() {
     let martTotal = 0, gypTotal = 0;
     const rows = [];
-    ids.forEach((bid) => {
+    ['jamsil', 'misa', 'dasan'].forEach((bid) => {
       let m = 0, g = 0;
       state.orders.forEach((o) => { if (o.branch === bid) { const t = totals(o); m += t.mart; g += t.gyp; } });
       martTotal += m; gypTotal += g;
       rows.push('<div class="st-row"><span class="st-name"><span class="dot mart"></span>세계로마트 ' + esc(BRANCHES[bid].name) + ' <em>별도 사업자</em></span><strong>' + won(m) + '</strong></div>');
     });
-    let gypLabel;
-    if (state.storeBranch === 'all') gypLabel = '과일양품 <em>강동 본점·다산점 · 별도 사업자</em>';
-    else if (state.storeBranch === 'dasan') gypLabel = '과일양품 다산점(2층) <em>별도 사업자</em>';
-    else gypLabel = '과일양품 강동 본점 <em>별도 사업자</em>';
-    rows.push('<div class="st-row"><span class="st-name"><span class="dot gyp"></span>' + gypLabel + '</span><strong>' + won(gypTotal) + '</strong></div>');
+    rows.push('<div class="st-row"><span class="st-name"><span class="dot gyp"></span>과일양품 <em>강동 본점·다산점 · 별도 사업자</em></span><strong>' + won(gypTotal) + '</strong></div>');
     rows.push('<div class="st-row total"><span class="st-name">합계 <em>사업자별 계좌로 분리 정산</em></span><strong>' + won(martTotal + gypTotal) + '</strong></div>');
-    $('#settle-grid').innerHTML = rows.join('');
+    return { html: rows.join(''), total: martTotal + gypTotal };
+  }
+  function renderSettle() {
+    const r = settleRows();
+    $('#sum-total').textContent = won(r.total);
+    $('#settle-grid').innerHTML = r.html;
+    $('#sum-toggle').setAttribute('aria-expanded', String(!!state.sumOpen));
+    $('#settle-wrap').hidden = !state.sumOpen;
   }
 
   function weightLimits(b) { return { min: b.weight * 0.9, max: b.weight * 1.1 }; }
@@ -1455,23 +1864,27 @@ a{color:inherit;text-decoration:none}
     return h;
   }
   function storeItemHTML(o, it, locked) {
+    const b = itemById(it.kind, it.id) || {};
     const amt = lineAmount(it);
     const chg = it.change;
     const key = o.id + '|' + it.kind + '|' + it.id;
     const editing = state.editing === key;
     const taxTag = it.tax === '면세' ? '<span class="tag green sm">면세</span>' : '<span class="tag sm">과세</span>';
+    const extra = (b.caution || []).map((c) => '<span class="tag amber sm">' + glyph('alert-circle') + esc(c) + '</span>').join('') +
+      (it.kind === 'mart' && b.weight ? '<span class="tag sm">중량변동</span>' : '');
     let chgLine = '';
     if (chg) {
       if (chg.type === 'soldout') chgLine = '<div class="ol-chg red">품절 처리 — 고객 확인·환불/제외 대상</div>';
       else if (chg.type === 'swap') chgLine = '<div class="ol-chg amber">대체: ' + esc(chg.name) + ' (' + signedWon(chg.price - it.price) + ')</div>';
-      else if (chg.type === 'weight') { const b = itemById(it.kind, it.id); chgLine = '<div class="ol-chg amber">무게 조정: ' + num(b.weight) + 'g → ' + num(chg.grams) + 'g (' + signedWon(chg.price - it.price) + ')</div>'; }
+      else if (chg.type === 'swap_pending') chgLine = '<div class="ol-chg amber">대체 승인 요청 중: ' + esc(chg.name) + ' (' + signedWon(chg.price - it.price) + ') · 고객 승인 대기</div>';
+      else if (chg.type === 'refund') chgLine = '<div class="ol-chg red">고객 부분 환불 선택 — 품목 제외·환불 대상</div>';
+      else if (chg.type === 'weight') { chgLine = '<div class="ol-chg amber">무게 조정: ' + num(b.weight) + 'g → ' + num(chg.grams) + 'g (' + signedWon(chg.price - it.price) + ')</div>'; }
     }
     const attrs = ' data-order="' + o.id + '" data-kind="' + it.kind + '" data-id="' + it.id + '"';
-    let h = '<div class="ol' + (chg ? ' has-chg' : '') + (chg && chg.type === 'soldout' ? ' soldout' : '') + '">' +
+    let h = '<div class="ol' + (chg ? ' has-chg' : '') + (chg && (chg.type === 'soldout' || chg.type === 'refund') ? ' soldout' : '') + '">' +
       '<div class="ol-main">' +
-        '<span class="ol-nm">' + esc(it.name) + '</span> ' + taxTag +
-        '<span class="ol-qty">×' + it.qty + '</span>' +
-        '<span class="ol-amt' + (chg && chg.type === 'soldout' ? ' strike' : '') + '">' + won(amt) + '</span>' +
+        '<div class="ol-info"><span class="ol-nm">' + esc(it.name) + '</span> ' + taxTag + ' ' + extra + '<span class="ol-qty">×' + it.qty + '</span></div>' +
+        '<span class="ol-amt' + (chg && (chg.type === 'soldout' || chg.type === 'refund') ? ' strike' : '') + '">' + won(amt) + '</span>' +
         (!locked ? '<button type="button" class="ol-edit btn line" data-act="toggle-item"' + attrs + ' aria-expanded="' + editing + '">품절·중량 조정</button>' : '') +
       '</div>' + chgLine + '</div>';
     if (editing && !locked) h += storeItemPanel(o, it);
@@ -1479,34 +1892,70 @@ a{color:inherit;text-decoration:none}
   }
   function storeActionsHTML(o) {
     const id = o.id;
+    if (o.cancel) return '<div class="oc-actions"><span class="tag danger">취소됨 · ' + esc(o.cancel.reason) + ' · ' + esc(o.cancel.refund) + '</span></div>';
     const needCold = hasKind(o, 'gyp');
     const coldOK = !needCold || !!o.coldbag;
+    const pendingAlt = o.altApproval && o.altApproval.state === 'pending';
     if (o.status === 'received') return '<div class="oc-actions"><button type="button" class="btn key" data-act="accept" data-order="' + id + '">' + glyph('check') + '주문 접수하기</button></div>';
     if (o.status === 'accepted') return '<div class="oc-actions"><button type="button" class="btn key" data-act="pick" data-order="' + id + '">' + glyph('shopping-bag') + '피킹 완료</button><span class="tiny faint">품절·대체·무게 변경은 배정 전까지 반영할 수 있어요.</span></div>';
     if (o.status === 'picked') {
-      let h = '<div class="oc-actions col"><span class="tiny quiet">배달사원 배정하기</span><div class="courier-picks">' +
-        Object.keys(COURIERS).map((k) => '<button type="button" class="cpick" data-act="assign" data-order="' + id + '" data-courier="' + k + '"' + (coldOK ? '' : ' disabled') + '><strong>' + esc(COURIERS[k].name) + '</strong><span>' + esc(COURIERS[k].zone) + '</span></button>').join('') +
-        '</div>' + (coldOK ? '' : '<span class="tiny" style="color:var(--accent)">빙수 포함 주문은 보냉백 분리 포장을 먼저 확인해 주세요.</span>') + '</div>';
+      const block = pendingAlt || !coldOK;
+      let h = '<div class="oc-actions col"><span class="tiny quiet">' + (pendingAlt ? '대체상품 고객 승인 대기 중 · 승인 전에는 배정 불가' : '배달사원 배정하기') + '</span><div class="courier-picks">' +
+        Object.keys(COURIERS).map((k) => '<button type="button" class="cpick" data-act="assign" data-order="' + id + '" data-courier="' + k + '"' + (block ? ' disabled' : '') + '><strong>' + esc(COURIERS[k].name) + '</strong><span>' + esc(COURIERS[k].zone) + '</span></button>').join('') +
+        '</div>' + (pendingAlt ? '<span class="tiny" style="color:var(--accent)">고객이 대체상품을 승인하기 전에는 배달사원 배정이 막혀요.</span>' : (coldOK ? '' : '<span class="tiny" style="color:var(--accent)">빙수 포함 주문은 보냉백 분리 포장을 먼저 확인해 주세요.</span>')) + '</div>';
       return h;
     }
-    if (o.status === 'assigned') return '<div class="oc-actions"><span class="tag amber">' + esc(COURIERS[o.courier].name) + ' 배정 · 배달 출발 전</span></div>';
-    if (o.status === 'departed') return '<div class="oc-actions"><span class="tag amber">' + esc(COURIERS[o.courier].name) + ' 배달 중</span></div>';
+    if (o.status === 'assigned') return '<div class="oc-actions"><span class="tag amber">' + esc(COURIERS[o.courier] ? COURIERS[o.courier].name : '') + (o.fail ? ' 재배달 예정 · 사유: ' + esc(o.fail.reason) : ' 배정 · 배달 출발 전') + '</span></div>';
+    if (o.status === 'departed') return '<div class="oc-actions"><span class="tag amber">' + esc(COURIERS[o.courier] ? COURIERS[o.courier].name : '') + ' 배달 중</span></div>';
+    if (o.status === 'failed') return '<div class="oc-actions"><span class="tag danger">배달 실패 · ' + esc(o.fail ? o.fail.reason : '') + ' · ' + esc(o.fail ? o.fail.action : '') + '</span></div>';
     return '<div class="oc-actions"><span class="tag green">' + glyph('check') + '배달 완료 · ' + esc(COURIERS[o.courier] ? COURIERS[o.courier].name : '') + '</span></div>';
+  }
+  function storeExceptionsHTML(o) {
+    if (['done', 'canceled', 'failed'].includes(o.status) || o.cancel) return '';
+    const hasSoldout = o.items.some((it) => it.change && it.change.type === 'soldout' && itemById(it.kind, it.id) && itemById(it.kind, it.id).alt);
+    const pending = o.altApproval && o.altApproval.state === 'pending';
+    const canAlt = hasSoldout || pending;
+    let h = '<div class="oc-ex">' +
+      '<button type="button" class="btn line sm" data-act="reject-open" data-order="' + o.id + '" aria-expanded="' + (state.rejectOpen === o.id) + '">주문 거절·취소</button>' +
+      '<button type="button" class="btn line sm" data-act="alt-req" data-order="' + o.id + '"' + (canAlt ? '' : ' disabled') + '>대체상품 승인 요청</button>' +
+    '</div>';
+    if (o.altApproval) {
+      if (o.altApproval.state === 'pending') h += '<div class="ol-chg amber">대체상품 고객 승인 대기 중 · 승인 전에는 배달사원 배정이 막혀요</div>';
+      else if (o.altApproval.state === 'approved') h += '<div class="ol-chg amber">고객 대체상품 승인 완료 · 대체 적용됨</div>';
+      else if (o.altApproval.state === 'refund') h += '<div class="ol-chg red">고객 부분 환불 선택 · 품목 제외 처리</div>';
+    }
+    if (state.rejectOpen === o.id) {
+      h += '<div class="ol-ex-panel">' +
+        '<div class="fh">주문 거절·취소 사유 <small>선택 후 확정하면 양쪽 하위 주문이 취소돼요</small></div>' +
+        '<div class="chips" role="group" aria-label="거절·취소 사유">' + REJECT_REASONS.map((r) =>
+          '<button type="button" class="chip" data-act="reject-reason" data-reason="' + r[0] + '" aria-pressed="' + (state.rejectReason === r[0]) + '">' + esc(r[1]) + '</button>').join('') + '</div>' +
+        '<div class="wnote">결제 완료 주문은 <strong>환불 대기</strong>, 만나서 결제 주문은 <strong>취소됨</strong>으로 표시돼요.</div>' +
+        '<div class="oc-ex"><button type="button" class="btn danger" data-act="reject-confirm" data-order="' + o.id + '">거절·취소 확정</button>' +
+        '<button type="button" class="btn line" data-act="reject-close">닫기</button></div>' +
+      '</div>';
+    }
+    return h;
   }
   function storeOrderCard(o) {
     const br = BRANCHES[o.branch];
     const t = totals(o);
-    const locked = o.status === 'assigned' || o.status === 'departed' || o.status === 'done';
+    const locked = ['assigned', 'departed', 'done', 'failed'].includes(o.status) || !!o.cancel;
     const st = storeStatus(o);
     const delta = t.total - o.initialTotal;
     const needCold = hasKind(o, 'gyp');
-    let h = '<article class="card store-card ocard" data-order="' + o.id + '">';
-    h += '<div class="oc-head"><div class="oc-title"><strong>#' + esc(o.code) + '</strong><span class="tag ' + st.cls + '">' + st.text + '</span>' + (o.sample ? '<span class="tag line">시연용 샘플</span>' : '') + '</div>' +
+    const eggs = hasEggs(o);
+    const wkg = o.weightKg != null ? o.weightKg : orderWeightKg(o);
+    const heavy = wkg >= HEAVY_KG;
+    let h = '<article class="card store-card ocard" data-order="' + o.id + '" data-code="' + esc(o.code) + '">';
+    h += '<div class="oc-head"><div class="oc-title"><strong>#' + esc(o.code) + '</strong><span class="tag ' + st.cls + '">' + st.text + '</span>' + (o.sample ? '<span class="tag line">시연용 샘플</span>' : '') + (o.sim ? '<span class="tag coral">시연 새 주문</span>' : '') + '</div>' +
       '<span class="oc-sub">' + esc(br.name) + ' · 오늘 ' + SLOTS[o.slot] + ' · ' + esc(o.time || '') + ' 접수</span></div>';
     h += '<div class="oc-meta"><span class="tag ' + (o.payment.method === 'meet' ? 'amber' : 'green') + '">' + esc(payLabelFull(o.payment)) + (o.payment.method === 'meet' ? ' · 현장 수금' : ' · 테스트 승인 완료') + '</span>' +
+      '<span class="tag ' + (o.altMode === 'refund' ? 'coral' : 'line') + '">' + (o.altMode === 'refund' ? '부분 환불 요청' : '대체 상품 허용') + '</span>' +
       (o.changed ? '<span class="tag amber">' + glyph('alert-circle') + '품절·대체·무게 변경 있음</span>' : '') +
       (delta !== 0 ? '<span class="tag ' + (delta > 0 ? 'amber' : 'coral') + '">결제 차액 ' + signedWon(delta) + '</span>' : '') +
-      (o.far ? '<span class="tag amber">권역 테스트 주소</span>' : '') + '</div>';
+      (o.far ? '<span class="tag amber">권역 테스트 주소</span>' : '') +
+      (heavy ? '<span class="tag black">' + glyph('alert-circle') + '중량물 주문 · 적재 주의</span>' : '') +
+      (wkg ? '<span class="tag line">총 추정 무게 ' + fmtKg(wkg) + '</span>' : '') + '</div>';
     h += '<div class="oc-addr">' + glyph('map-pin') + '<span>' + esc(o.customer.addr) + ' · 공동현관 ' + esc(o.customer.gate || '—') + (o.customer.memo ? ' · ' + esc(o.customer.memo) : '') + '</span></div>';
     ['mart', 'gyp'].forEach((kind) => {
       const items = o.items.filter((x) => x.kind === kind);
@@ -1517,6 +1966,15 @@ a{color:inherit;text-decoration:none}
         '<div class="items">' + items.map((it) => storeItemHTML(o, it, locked)).join('') + '</div>' +
         '</div>';
     });
+    if (eggs) {
+      if (!locked && o.status === 'accepted') {
+        h += '<label class="check"><input type="checkbox" data-act="eggpack" data-order="' + o.id + '"' + (o.eggPack ? ' checked' : '') + '><span class="box">' + glyph('check') + '</span><span>계란 별도 상단 분리 포장 (파손 주의)</span></label>';
+      } else if (o.eggPack) {
+        h += '<div class="tagline"><span class="tag green">' + glyph('check') + '계란 별도 상단 분리 포장 확인됨</span></div>';
+      } else {
+        h += '<div class="tagline"><span class="tag amber">' + glyph('alert-circle') + '계란 별도 상단 분리 포장 미확인</span></div>';
+      }
+    }
     if (combineOK(o)) h += '<div class="tagline"><span class="tag green">' + glyph('snow') + '합배송 · 보냉백 분리 포장 필요 (2층 과일양품)</span></div>';
     if (needCold) {
       if (!locked && (o.status === 'accepted' || o.status === 'picked')) {
@@ -1528,6 +1986,7 @@ a{color:inherit;text-decoration:none}
       }
     }
     h += storeActionsHTML(o);
+    h += storeExceptionsHTML(o);
     if (o.status === 'done') h += '<div class="tiny faint">' + esc(o.doneAt || '') + ' 배달 완료 · ' + (o.payment.method === 'meet' ? '현장 수금 완료' : '선결제') + (o.photo ? ' · 사진 첨부' : '') + '</div>';
     h += '</article>';
     return h;
@@ -1537,7 +1996,7 @@ a{color:inherit;text-decoration:none}
     $('#store-branch-chips').innerHTML = [['all', '전체'], ['jamsil', '잠실점'], ['misa', '미사점'], ['dasan', '다산점']].map((c) =>
       '<button type="button" class="chip" data-act="set-store-branch" data-branch="' + c[0] + '" aria-pressed="' + (state.storeBranch === c[0]) + '">' + c[1] + '</button>').join('');
     const list = state.orders.filter((o) => state.storeBranch === 'all' || o.branch === state.storeBranch);
-    const rank = { received: 0, accepted: 1, picked: 2, assigned: 3, departed: 4, done: 5 };
+    const rank = { received: 0, accepted: 1, picked: 2, assigned: 3, departed: 4, done: 5, failed: 5, canceled: 6 };
     list.sort((a, b) => (rank[a.status] - rank[b.status]) || (b.ts - a.ts));
     const samples = list.filter((o) => o.sample).length;
     $('#store-count').textContent = '주문 ' + list.length + '건' + (samples ? ' · 시연용 샘플 ' + samples + '건 포함' : '');
@@ -1549,21 +2008,28 @@ a{color:inherit;text-decoration:none}
   function courierCard(o) {
     const br = BRANCHES[o.branch];
     const t = totals(o);
+    const fee = feeOf(o);
     const hMart = hasKind(o, 'mart'), hGyp = hasKind(o, 'gyp');
     const meet = o.payment.method === 'meet';
     const delta = t.total - o.initialTotal;
+    const wkg = o.weightKg != null ? o.weightKg : orderWeightKg(o);
+    const heavy = wkg >= HEAVY_KG;
+    const eggs = hasEggs(o);
     const mapHref = 'https://map.kakao.com/link/search/' + encodeURIComponent(o.customer.addr.replace(/\s*\(시연 주소\)\s*/, ''));
-    let h = '<article class="card courier-card ocard" data-order="' + o.id + '">';
-    h += '<div class="oc-head"><div class="oc-title"><strong>#' + esc(o.code) + '</strong><span class="tag ' + (o.status === 'departed' ? 'coral' : 'line') + '">' + (o.status === 'departed' ? '배달 중' : '배정됨 · 출발 전') + '</span></div>' +
+    const stTag = o.status === 'departed' ? '<span class="tag coral">배달 중</span>' : (o.fail ? '<span class="tag amber">재배달 예정 · ' + esc(o.fail.reason) + '</span>' : '<span class="tag line">배정됨 · 출발 전</span>');
+    let h = '<article class="card courier-card ocard" data-order="' + o.id + '" data-code="' + esc(o.code) + '">';
+    h += '<div class="oc-head"><div class="oc-title"><strong>#' + esc(o.code) + '</strong>' + stTag + '</div>' +
       '<span class="oc-sub">' + esc(br.name) + ' · 오늘 ' + SLOTS[o.slot] + '</span></div>';
     h += '<div class="c-addr"><strong>' + esc(o.customer.addr) + '</strong>' +
       '<div class="c-gate"><span class="tag line">' + glyph('home') + '공동현관 ' + esc(o.customer.gate || '없음') + '</span>' + (o.customer.memo ? '<span class="tiny faint">' + esc(o.customer.memo) + '</span>' : '') + '</div></div>';
     if (meet) {
       const sub = paySubShort(o.payment);
-      const splitNote = (hMart && hGyp)
-        ? '세계로마트 ' + won(t.mart) + ' + 과일양품 ' + won(t.gyp) + ' · 사업자별 영수증 분리'
-        : (hMart ? '세계로마트 ' + esc(br.name) + ' · 별도 영수증' : '과일양품 · 별도 영수증');
-      h += '<div class="pay-flag meet">' + glyph('wallet') + '<div><strong>만나서 결제 - ' + sub + ' ' + won(t.total) + ' 수금 필요</strong><span>' + splitNote + '</span></div></div>';
+      const parts = [];
+      if (hMart) parts.push('세계로마트 ' + won(t.mart));
+      if (hGyp) parts.push('과일양품 ' + won(t.gyp));
+      if (fee > 0) parts.push('배달비 ' + won(fee));
+      const splitNote = (parts.length > 1 ? parts.join(' + ') : parts[0]) + ' · 사업자별 영수증 분리';
+      h += '<div class="pay-flag meet">' + glyph('wallet') + '<div><strong>만나서 결제 - ' + sub + ' ' + won(t.total + fee) + ' 수금 필요</strong><span>' + splitNote + '</span></div></div>';
     } else {
       h += '<div class="pay-flag paid">' + glyph('check-circle') + '<div><strong>선결제 완료 - 문 앞 비대면</strong><span>' + esc(payLabelFull(o.payment)) + ' · 테스트 승인 ' + esc(approvalText(o)) + '</span></div></div>';
     }
@@ -1571,11 +2037,15 @@ a{color:inherit;text-decoration:none}
     const warn = [];
     if (hGyp) warn.push('<span class="tag amber">' + glyph('alert-circle') + '빙수 포함 · 보냉백 확인</span>');
     if (combineOK(o)) warn.push('<span class="tag green">합배송 · 보냉백 분리 포장</span>');
+    if (eggs) warn.push('<span class="tag amber">파손 주의 · 계란</span>');
+    if (heavy) warn.push('<span class="tag black">' + glyph('alert-circle') + '중량물 주문 · 적재 주의</span>');
+    if (wkg) warn.push('<span class="tag line">총 추정 무게 ' + fmtKg(wkg) + '</span>');
     if (warn.length) h += '<div class="c-warn">' + warn.join('') + '</div>';
     h += '<div class="c-items">' + o.items.map((it) => {
       let nm = it.name;
-      if (it.change && it.change.type === 'swap') nm = it.name + ' → ' + it.change.name;
+      if (it.change && (it.change.type === 'swap' || it.change.type === 'swap_pending')) nm = it.name + ' → ' + it.change.name;
       if (it.change && it.change.type === 'soldout') nm = it.name + '(품절)';
+      if (it.change && it.change.type === 'refund') nm = it.name + '(부분 환불)';
       return '<span>' + esc(nm) + ' ×' + it.qty + '</span>';
     }).join('') + '</div>';
     h += '<a class="use-link" href="' + mapHref + '" target="_blank" rel="noopener noreferrer">' + glyph('navigation') + '길찾기</a>';
@@ -1591,8 +2061,20 @@ a{color:inherit;text-decoration:none}
         h += '<div class="photo-preview">' + (o.photoSrc ? '<img src="' + esc(o.photoSrc) + '" alt="배달 사진 샘플">' : '') +
           '<span>' + (o.photoSrc ? '샘플 배달 사진이 첨부됐어요 (시연).' : '배달 사진이 첨부됐어요' + (o.photoName ? ' (' + esc(o.photoName) + ')' : '') + '.') + '</span></div>';
       }
-      if (meet) h += '<label class="check"><input type="checkbox" data-act="collected"' + attrs + (o.collected ? ' checked' : '') + '><span class="box">' + glyph('check') + '</span><span>현장 수금 완료 확인 (' + paySubShort(o.payment) + ' ' + won(t.total) + ')</span></label>';
+      if (meet) h += '<label class="check"><input type="checkbox" data-act="collected"' + attrs + (o.collected ? ' checked' : '') + '><span class="box">' + glyph('check') + '</span><span>현장 수금 완료 확인 (' + paySubShort(o.payment) + ' ' + won(t.total + fee) + ')</span></label>';
       h += '<button type="button" class="btn ' + (o.status === 'departed' ? 'accent' : 'key') + ' big" data-act="deliver"' + attrs + '>' + glyph('check-circle') + (o.photo ? '사진과 함께 배달 완료' : '문 앞 배달 완료') + '</button>';
+      if (o.status === 'departed') h += '<button type="button" class="btn line big" data-act="fail-open" data-order="' + o.id + '" aria-expanded="' + (state.failOpen === o.id) + '">' + glyph('alert-circle') + '배달 실패</button>';
+      if (state.failOpen === o.id) {
+        h += '<div class="ol-ex-panel">' +
+          '<div class="fh">실패 사유 <small>하나를 선택해 주세요</small></div>' +
+          '<div class="chips" role="group" aria-label="배달 실패 사유">' + FAIL_REASONS.map((r) => '<button type="button" class="chip" data-act="fail-reason" data-reason="' + r[0] + '" aria-pressed="' + (state.failReason === r[0]) + '">' + esc(r[1]) + '</button>').join('') + '</div>' +
+          '<div class="fh">후속 조치 <small>하나를 선택해 주세요</small></div>' +
+          '<div class="chips" role="group" aria-label="배달 실패 후속 조치">' + FAIL_ACTIONS.map((a) => '<button type="button" class="chip" data-act="fail-action" data-action="' + a[0] + '" aria-pressed="' + (state.failAction === a[0]) + '">' + esc(a[1]) + '</button>').join('') + '</div>' +
+          '<div class="wnote">재배달 → 다시 배정 상태로 돌아가요 · 반송·폐기 → 배달 실패로 종료되고 고객 주문내역에 표시돼요.</div>' +
+          '<div class="oc-ex"><button type="button" class="btn danger" data-act="fail-confirm" data-order="' + o.id + '">배달 실패 처리</button>' +
+          '<button type="button" class="btn line" data-act="fail-close">닫기</button></div>' +
+        '</div>';
+      }
     }
     h += '</article>';
     return h;
@@ -1608,11 +2090,12 @@ a{color:inherit;text-decoration:none}
     $('#courier-orders').innerHTML = list.length
       ? list.map(courierCard).join('')
       : '<div class="empty-box">' + glyph('car') + '<strong>배정된 배달이 없어요.</strong><p>매장 접수에서 피킹 완료 후 배달사원을 배정하면 여기에 표시돼요.</p></div>';
-    const done = state.orders.filter((o) => o.courier === state.courier && o.status === 'done').sort((a, b) => b.ts - a.ts);
+    const done = state.orders.filter((o) => o.courier === state.courier && (o.status === 'done' || o.status === 'failed')).sort((a, b) => b.ts - a.ts);
     $('#courier-done').innerHTML = done.length ? done.map((o) => {
       const t = totals(o);
-      return '<div class="done-row"><span><strong>#' + esc(o.code) + '</strong> · ' + esc(BRANCHES[o.branch].name) + ' · ' + won(t.total) + (o.payment.method === 'meet' ? ' · 현장 수금 완료' : '') + '</span>' +
-        '<span class="faint">' + esc(o.doneAt || o.time || '') + ' 완료' + (o.photo ? ' · 사진 첨부' : '') + '</span></div>';
+      const failed = o.status === 'failed';
+      return '<div class="done-row"><span><strong>#' + esc(o.code) + '</strong> · ' + esc(BRANCHES[o.branch].name) + ' · ' + won(t.total + feeOf(o)) + (failed ? ' · <strong>배달 실패 · ' + esc(o.fail ? o.fail.reason : '') + ' · ' + esc(o.fail ? o.fail.action : '') + '</strong>' : (o.payment.method === 'meet' ? ' · 현장 수금 완료' : '')) + '</span>' +
+        '<span class="faint">' + esc(o.doneAt || o.time || '') + (failed ? ' 실패' : ' 완료') + (o.photo ? ' · 사진 첨부' : '') + '</span></div>';
     }).join('') : '<div class="done-empty">완료된 배달이 없어요.</div>';
   }
 
@@ -1624,22 +2107,53 @@ a{color:inherit;text-decoration:none}
     else renderStaff();
     renderSheet();
     renderBranchSheet();
+    renderDetail();
     if (state.view === 'customer') renderFloatbar();
     if (state.orders.length) {
-      const pending = state.orders.filter((o) => o.status === 'received').length;
+      const pending = state.orders.filter((o) => o.status === 'received' && !o.cancel).length;
       const el = $('#rc-store'); if (el) el.textContent = pending ? pending : '';
       const active = state.orders.filter((o) => o.courier === state.courier && (o.status === 'assigned' || o.status === 'departed')).length;
       const el2 = $('#rc-courier'); if (el2) el2.textContent = active ? active : '';
     }
   }
 
-  // ---------- toast ----------
+  // ---------- toast / beep / flash ----------
   function toast(msg) {
     const t = $('#toast');
     t.textContent = msg;
     t.hidden = false;
     clearTimeout(state.toastTimer);
-    state.toastTimer = setTimeout(() => { t.hidden = true; }, 2800);
+    state.toastTimer = setTimeout(() => { t.hidden = true; }, 3000);
+  }
+  function beepSound() {
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      const ctx = new AC();
+      const t0 = ctx.currentTime;
+      [0, 0.24].forEach((off, i) => {
+        const o = ctx.createOscillator();
+        const g = ctx.createGain();
+        o.type = 'sine';
+        o.frequency.value = i ? 1046 : 880;
+        g.gain.setValueAtTime(0.0001, t0 + off);
+        g.gain.exponentialRampToValueAtTime(0.16, t0 + off + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001, t0 + off + 0.2);
+        o.connect(g); g.connect(ctx.destination);
+        o.start(t0 + off); o.stop(t0 + off + 0.22);
+      });
+      setTimeout(() => { try { ctx.close(); } catch (e) {} }, 900);
+    } catch (e) {}
+  }
+  function flashOrder(id, beep) {
+    const el = document.querySelector('#store-orders [data-order="' + id + '"]');
+    if (el) {
+      el.classList.remove('flash');
+      void el.offsetWidth;
+      el.classList.add('flash');
+      setTimeout(() => { el.classList.remove('flash'); }, 2800);
+    }
+    if (beep && state.soundOn) beepSound();
   }
 
   // ---------- actions ----------
@@ -1660,13 +2174,17 @@ a{color:inherit;text-decoration:none}
   }
   function setBranch(id) {
     if (!BRANCHES[id] || state.branch === id) { state.branchSheetOpen = false; renderAll(); return; }
+    const prevId = state.branch;
+    const prevName = BRANCHES[prevId].name;
+    const prevCount = cartCountOf(prevId);
     state.branch = id;
     ssSet('ui:branch', id);
     state.editing = null;
     loadCart(id);
     state.branchSheetOpen = false;
     renderAll();
-    toast(BRANCHES[id].name + '으로 변경했어요');
+    if (prevCount > 0) toast(BRANCHES[id].name + '으로 변경했어요 · ' + prevName + ' 장바구니 ' + prevCount + '개는 보관 중');
+    else toast(BRANCHES[id].name + '으로 변경했어요');
   }
   function addQty(kind, id, delta) {
     const cur = state.cart[kind][id] || 0;
@@ -1676,11 +2194,15 @@ a{color:inherit;text-decoration:none}
     if (!cartSummary().count) { toast('장바구니가 비어 있어요'); return; }
     state.sheetOpen = true;
     renderAll();
-    const sh = $('.sheet');
+    const sh = $('.sheet', $('#sheet-overlay'));
     if (sh) sh.focus();
   }
   function closeSheet() {
     state.sheetOpen = false;
+    renderAll();
+  }
+  function closeDetail() {
+    state.detail = null;
     renderAll();
   }
   function placeOrder() {
@@ -1715,7 +2237,11 @@ a{color:inherit;text-decoration:none}
       payment: { method: sh.pay, sub: sh.pay === 'meet' ? sh.sub : null },
       items: items,
       initialTotal: items.reduce((a, it) => a + it.price * it.qty, 0),
-      status: 'received', courier: null, changed: false, coldbag: false, far: !!sh.far,
+      deliveryFee: s.fee,
+      altMode: sh.altMode === 'refund' ? 'refund' : 'swap',
+      weightKg: s.weightKg,
+      status: 'received', courier: null, changed: false, coldbag: false, eggPack: false, far: !!sh.far,
+      altApproval: null, cancel: null, fail: null,
       history: [{ s: 'received', at: nowTime(now) }],
       photo: false, photoSrc: '', photoName: '', collected: false,
       approvals: {
@@ -1734,6 +2260,7 @@ a{color:inherit;text-decoration:none}
     state.sheet.memo = '';
     state.sheet.far = false;
     state.tab = 'orders';
+    ssSet('ui:newOrder', '1');
     renderAll();
     toast('주문 접수 완료 · ' + code + (hasGyp ? ' / ' + gypNo : '') + ' — 매장 접수에서 확인하세요');
   }
@@ -1745,17 +2272,19 @@ a{color:inherit;text-decoration:none}
   }
   function storeAccept(id) {
     const o = getOrder(id);
-    if (!o || o.status !== 'received') return;
+    if (!o || o.status !== 'received' || o.cancel) return;
     setStatus(o, 'accepted'); persistOrder(o); renderAll(); toast('주문 접수 완료 — #' + o.code);
   }
   function storePick(id) {
     const o = getOrder(id);
     if (!o || o.status !== 'accepted') return;
+    if (hasEggs(o) && !o.eggPack) { toast('계란 별도 상단 분리 포장을 먼저 체크해 주세요 (파손 주의)'); return; }
     setStatus(o, 'picked'); persistOrder(o); renderAll(); toast('피킹 완료 — #' + o.code);
   }
   function storeAssign(id, courier) {
     const o = getOrder(id);
     if (!o || o.status !== 'picked' || !COURIERS[courier]) return;
+    if (o.altApproval && o.altApproval.state === 'pending') { toast('고객의 대체상품 승인을 기다리는 중이에요 · 승인 전에는 배달사원을 배정할 수 없어요'); return; }
     if (hasKind(o, 'gyp') && !o.coldbag) { toast('보냉백 분리 포장 확인을 먼저 체크해 주세요'); return; }
     o.courier = courier;
     setStatus(o, 'assigned'); persistOrder(o); renderAll(); toast(COURIERS[courier].name + ' 배정 완료 — #' + o.code);
@@ -1768,7 +2297,8 @@ a{color:inherit;text-decoration:none}
   function applyChange(orderId, kind, id, action) {
     const o = getOrder(orderId);
     if (!o) return;
-    if (o.status === 'assigned' || o.status === 'departed' || o.status === 'done') return;
+    if (['assigned', 'departed', 'done', 'failed'].includes(o.status) || o.cancel) return;
+    if (o.altApproval && o.altApproval.state === 'pending') { toast('고객 대체상품 승인 대기 중에는 품목을 바꿀 수 없어요'); return; }
     const it = o.items.find((x) => x.kind === kind && x.id === id);
     if (!it) return;
     const b = itemById(kind, id);
@@ -1796,8 +2326,50 @@ a{color:inherit;text-decoration:none}
       it.change = null;
     }
     o.changed = o.items.some((x) => !!x.change);
+    if (o.altApproval && !o.items.some((x) => x.change && (x.change.type === 'swap_pending'))) o.altApproval = null;
     persistOrder(o);
     renderAll();
+  }
+  function requestAlt(orderId) {
+    const o = getOrder(orderId);
+    if (!o || ['assigned', 'departed', 'done', 'failed'].includes(o.status) || o.cancel) return;
+    if (o.altApproval && o.altApproval.state === 'pending') { toast('이미 고객 승인 대기 중이에요'); return; }
+    const targets = o.items.filter((it) => it.change && it.change.type === 'soldout' && itemById(it.kind, it.id) && itemById(it.kind, it.id).alt);
+    if (!targets.length) { toast('품절 처리된 상품이 없어요 · 먼저 품절 처리를 해 주세요'); return; }
+    targets.forEach((it) => {
+      const b = itemById(it.kind, it.id);
+      it.change = { type: 'swap_pending', name: b.alt.name, price: b.alt.price, delta: b.alt.price - it.price, from: it.name };
+    });
+    o.altApproval = { state: 'pending', at: nowTime(), count: targets.length };
+    persistOrder(o); renderAll();
+    toast('대체상품 승인 요청을 보냈어요 · 고객 승인 전에는 배달사원 배정이 막혀요');
+  }
+  function altRespond(orderId, ok) {
+    const o = getOrder(orderId);
+    if (!o || !o.altApproval || o.altApproval.state !== 'pending') return;
+    o.items.forEach((it) => {
+      if (it.change && it.change.type === 'swap_pending') {
+        if (ok) it.change = { type: 'swap', name: it.change.name, price: it.change.price, delta: it.change.delta };
+        else it.change = { type: 'refund', from: it.change.from || it.name };
+      }
+    });
+    o.altApproval.state = ok ? 'approved' : 'refund';
+    o.changed = o.items.some((x) => !!x.change);
+    persistOrder(o); renderAll();
+    toast(ok ? '대체상품을 승인했어요' : '부분 환불을 선택했어요');
+  }
+  function confirmReject(orderId) {
+    const o = getOrder(orderId);
+    if (!o || ['done', 'canceled', 'failed'].includes(o.status) || o.cancel) return;
+    const r = REJECT_REASONS.find((x) => x[0] === state.rejectReason) || REJECT_REASONS[0];
+    const prepaid = o.payment.method !== 'meet';
+    o.cancel = { reason: r[1], code: r[0], at: nowTime(), refund: prepaid ? '환불 대기' : '취소됨' };
+    ['mart', 'gyp'].forEach((k) => { if (o.approvals && o.approvals[k]) o.approvals[k].state = 'canceled'; });
+    o.courier = null;
+    setStatus(o, 'canceled');
+    state.rejectOpen = null;
+    persistOrder(o); renderAll();
+    toast('주문 취소 완료 · #' + o.code + ' · ' + o.cancel.refund);
   }
   function courierDepart(id) {
     const o = getOrder(id);
@@ -1807,9 +2379,24 @@ a{color:inherit;text-decoration:none}
   function courierDeliver(id) {
     const o = getOrder(id);
     if (!o || o.status !== 'departed') return;
-    if (o.payment.method === 'meet' && !o.collected) { toast('현장 수금 완료 확인을 먼저 체크해 주세요'); return; }
+    const fee = feeOf(o);
+    if (o.payment.method === 'meet' && !o.collected) { toast('현금 수금 완료 확인을 먼저 체크해 주세요'); return; }
     if (o.payment.method === 'meet') o.collected = true;
     setStatus(o, 'done'); persistOrder(o); renderAll(); toast('배달 완료 — #' + o.code);
+  }
+  function confirmFail(orderId) {
+    const o = getOrder(orderId);
+    if (!o || o.status !== 'departed') return;
+    if (!state.failReason || !state.failAction) { toast('실패 사유와 후속 조치를 모두 선택해 주세요'); return; }
+    const r = FAIL_REASONS.find((x) => x[0] === state.failReason);
+    const a = FAIL_ACTIONS.find((x) => x[0] === state.failAction);
+    if (!r || !a) return;
+    o.fail = { reason: r[1], action: a[1], code: a[0], at: nowTime() };
+    if (a[0] === 'redeliver') setStatus(o, 'assigned');
+    else setStatus(o, 'failed');
+    state.failOpen = null; state.failReason = null; state.failAction = null;
+    persistOrder(o); renderAll();
+    toast(a[0] === 'redeliver' ? '배달 실패 기록 · 재배달로 되돌렸어요 — #' + o.code : '배달 실패 처리 · ' + r[1] + ' / ' + a[1] + ' — #' + o.code);
   }
   function samplePhoto(id) {
     const o = getOrder(id);
@@ -1817,34 +2404,94 @@ a{color:inherit;text-decoration:none}
     o.photo = true; o.photoSrc = 'img/sample_doorstep.jpg'; o.photoName = '';
     persistOrder(o); renderAll(); toast('샘플 배달 사진을 첨부했어요 (시연)');
   }
+  function simNewOrder() {
+    const now = new Date();
+    const mmdd = pad2(now.getMonth() + 1) + pad2(now.getDate());
+    const seq = rnd4();
+    const bid = state.storeBranch === 'all' ? 'dasan' : state.storeBranch;
+    if (!BRANCHES[bid]) return;
+    const br = BRANCHES[bid];
+    const items = [makeItem('mart', 'ramen', 1), makeItem('mart', 'greenonion', 2), makeItem('mart', 'water', 1)];
+    if (bid === 'dasan') items.push(makeItem('gyp', 'injeolmi', 1));
+    const code = br.code + '-' + mmdd + '-' + seq;
+    const hasGyp = items.some((x) => x.kind === 'gyp');
+    let martAmt = 0, wkg = 0, init = 0;
+    items.forEach((it) => {
+      init += it.price * it.qty;
+      if (it.kind === 'mart') martAmt += it.price * it.qty;
+      wkg += weightKgOf(it.kind, itemById(it.kind, it.id)) * it.qty;
+    });
+    const o = {
+      id: 's' + now.getTime().toString(36) + Math.random().toString(36).slice(2, 5),
+      sample: true, sim: true, ts: now.getTime(), createdAt: now.toISOString(), time: nowTime(now),
+      code: code, branch: bid, slot: 0,
+      customer: { addr: DEFAULT_ADDR, gate: '1234#', memo: '시연 새 주문' },
+      payment: { method: 'card', sub: null },
+      items: items, initialTotal: init,
+      deliveryFee: martAmt >= DELIVERY.freeFrom ? 0 : DELIVERY.fee,
+      altMode: 'swap', weightKg: Math.round(wkg * 10) / 10,
+      status: 'received', courier: null, changed: false, coldbag: false, eggPack: false, far: false,
+      altApproval: null, cancel: null, fail: null,
+      history: [{ s: 'received', at: nowTime(now) }],
+      photo: false, photoSrc: '', photoName: '', collected: false,
+      approvals: { mart: { no: code, approval: 'TST-AP-' + rnd4() + '-' + rnd4() }, gyp: hasGyp ? { no: 'GYP-' + mmdd + '-' + seq, approval: 'TST-AP-' + rnd4() + '-' + rnd4() } : null }
+    };
+    saveOrder(o);
+    state.orders.unshift(o);
+    state.orders.sort((a, b) => b.ts - a.ts);
+    renderAll();
+    flashOrder(o.id, true);
+    toast('새 주문 도착 · #' + o.code);
+  }
 
   // ---------- events ----------
   document.addEventListener('click', (e) => {
     const el = e.target && e.target.closest ? e.target.closest('[data-act]') : null;
-    if (!el || el.disabled) return;
+    if (!el || el.disabled) {
+      const card = e.target && e.target.closest ? e.target.closest('#view-customer [data-item]') : null;
+      if (card && state.view === 'customer') {
+        const parts = card.dataset.item.split(':');
+        openDetail(parts[0], parts[1]);
+      }
+      return;
+    }
     const d = el.dataset;
     switch (d.act) {
       case 'go-tab': goTab(d.tab); break;
       case 'go-cat': goCat(d.cat); break;
-      case 'open-branch': state.branchSheetOpen = true; renderAll(); const bs = $('.sheet', $('#branch-overlay')); if (bs) bs.focus(); break;
+      case 'open-branch': state.branchSheetOpen = true; renderAll(); { const bs = $('.sheet', $('#branch-overlay')); if (bs) bs.focus(); } break;
       case 'close-branch': state.branchSheetOpen = false; renderAll(); break;
       case 'set-branch': setBranch(d.branch); break;
-      case 'open-staff': state.view = 'staff'; ssSet('ui:view', 'staff'); state.tab = state.tab; renderAll(); window.scrollTo(0, 0); break;
+      case 'open-staff':
+        state.view = 'staff'; ssSet('ui:view', 'staff'); renderAll(); window.scrollTo(0, 0);
+        if (ssGet('ui:newOrder') === '1') {
+          ssDel('ui:newOrder');
+          const fresh = state.orders.find((o) => o.status === 'received' && !o.cancel && !o.sample) || state.orders.find((o) => o.status === 'received' && !o.cancel);
+          if (fresh && state.staff === 'store') flashOrder(fresh.id, true);
+        }
+        break;
       case 'back-customer': state.view = 'customer'; ssSet('ui:view', 'customer'); renderAll(); window.scrollTo(0, 0); break;
       case 'set-staff': state.staff = d.staff === 'courier' ? 'courier' : 'store'; ssSet('ui:staff', state.staff); renderAll(); window.scrollTo(0, 0); break;
       case 'set-deal': state.dealFilter = d.deal; renderAll(); break;
       case 'inc': addQty(d.kind, d.id, 1); break;
       case 'dec': addQty(d.kind, d.id, -1); break;
+      case 'clear-search': clearSearch(); break;
+      case 'open-detail': openDetail(d.kind, d.id); break;
+      case 'close-detail': closeDetail(); break;
       case 'open-sheet': openSheet(); break;
       case 'close-sheet': closeSheet(); break;
       case 'set-slot': state.sheet.slot = parseInt(d.slot, 10) || 0; renderAll(); break;
       case 'set-pay': state.sheet.pay = d.pay; renderAll(); break;
       case 'set-sub': state.sheet.sub = d.sub; renderAll(); break;
+      case 'set-altmode': state.sheet.altMode = d.mode === 'refund' ? 'refund' : 'swap'; renderAll(); break;
       case 'toggle-demo': state.sheet.demoOpen = !state.sheet.demoOpen; renderAll(); break;
       case 'toggle-far': state.sheet.far = !state.sheet.far; renderAll(); break;
       case 'place-order': placeOrder(); break;
       case 'set-store-branch': state.storeBranch = d.branch; ssSet('ui:storeBranch', d.branch); renderAll(); break;
       case 'set-courier': state.courier = d.courier; ssSet('ui:courier', d.courier); renderAll(); break;
+      case 'toggle-sound': state.soundOn = !state.soundOn; ssSet('ui:sound', state.soundOn ? '1' : '0'); renderAll(); break;
+      case 'toggle-summary': state.sumOpen = !state.sumOpen; renderAll(); break;
+      case 'sim-new-order': simNewOrder(); break;
       case 'accept': storeAccept(d.order); break;
       case 'pick': storePick(d.order); break;
       case 'assign': storeAssign(d.order, d.courier); break;
@@ -1854,13 +2501,28 @@ a{color:inherit;text-decoration:none}
       case 'chg-wminus': applyChange(d.order, d.kind, d.id, 'wminus'); break;
       case 'chg-wplus': applyChange(d.order, d.kind, d.id, 'wplus'); break;
       case 'chg-reset': applyChange(d.order, d.kind, d.id, 'reset'); break;
+      case 'reject-open': state.rejectOpen = state.rejectOpen === d.order ? null : d.order; renderAll(); break;
+      case 'reject-close': state.rejectOpen = null; renderAll(); break;
+      case 'reject-reason': state.rejectReason = d.reason; renderAll(); break;
+      case 'reject-confirm': confirmReject(d.order); break;
+      case 'alt-req': requestAlt(d.order); break;
+      case 'alt-approve': altRespond(d.order, true); break;
+      case 'alt-refund': altRespond(d.order, false); break;
+      case 'fail-open': state.failOpen = state.failOpen === d.order ? null : d.order; state.failReason = null; state.failAction = null; renderAll(); break;
+      case 'fail-close': state.failOpen = null; renderAll(); break;
+      case 'fail-reason': state.failReason = d.reason; renderAll(); break;
+      case 'fail-action': state.failAction = d.action; renderAll(); break;
+      case 'fail-confirm': confirmFail(d.order); break;
       case 'depart': courierDepart(d.order); break;
       case 'deliver': courierDeliver(d.order); break;
       case 'sample-photo': samplePhoto(d.order); break;
     }
   });
   document.addEventListener('input', (e) => {
-    const f = e.target && e.target.closest ? e.target.closest('[data-field]') : null;
+    const t = e.target;
+    if (!t) return;
+    if (t.classList && t.classList.contains('s-input')) { onSearchInput(t.value, t); return; }
+    const f = t.closest ? t.closest('[data-field]') : null;
     if (f) state.sheet[f.dataset.field] = f.value;
   });
   document.addEventListener('change', (e) => {
@@ -1876,6 +2538,11 @@ a{color:inherit;text-decoration:none}
       if (!o) return;
       o.coldbag = !!el.checked;
       persistOrder(o); renderAll();
+    } else if (el.dataset.act === 'eggpack') {
+      const o = getOrder(el.dataset.order);
+      if (!o) return;
+      o.eggPack = !!el.checked;
+      persistOrder(o); renderAll();
     } else if (el.dataset.act === 'photo') {
       const o = getOrder(el.dataset.order);
       if (!o) return;
@@ -1884,7 +2551,14 @@ a{color:inherit;text-decoration:none}
     }
   });
   document.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && e.target && e.target.closest && e.target.closest('#view-customer [data-item]') && e.target.getAttribute('role') === 'button') {
+      const card = e.target.closest('[data-item]');
+      const parts = card.dataset.item.split(':');
+      openDetail(parts[0], parts[1]);
+      return;
+    }
     if (e.key !== 'Escape') return;
+    if (state.detail) closeDetail();
     if (state.sheetOpen) closeSheet();
     if (state.branchSheetOpen) { state.branchSheetOpen = false; renderAll(); }
   });
@@ -1895,6 +2569,7 @@ a{color:inherit;text-decoration:none}
     loadCart(state.branch);
     if (!(state.sheet.slot >= 0 && state.sheet.slot < SLOTS.length)) state.sheet.slot = 0;
     if (!PAY_OPTS.some((p) => p.id === state.sheet.pay)) state.sheet.pay = 'card';
+    if (!['swap', 'refund'].includes(state.sheet.altMode)) state.sheet.altMode = 'swap';
     renderAll();
   }
   init();
